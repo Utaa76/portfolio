@@ -97,3 +97,24 @@ p, li { orphans: 3; widows: 3; }
 .project__body { grid-template-columns: 1fr 46mm; gap: 7mm; }
 .meta__link { color: #111; border: 0; }
 .meta__link span { display: none; }
+
+/* Flat light theme → plain document */
+:root { --canvas: #fff; --surface-1: #fff; --ink: #111; --ink-muted: #444; --line: #e2e2e2; --line-2: #cfcfcf; }
+#skills { background: #fff !important; }
+.hero { border-bottom: 2px solid #111; }
+.hero__status { color: #111; background: none; }
+.project__num { border-top-width: 2px; padding-top: 2mm; }
+.about__facts { background: none; padding: 0; border-top: 1px solid var(--line); }
+.about__facts dl > div:last-child { border-bottom: 1px solid var(--line); }
+.skills { gap: 0; background: none; border: 0; }
+.skills__col { background: none; }
+.skills li span { color: #444; }
+.eyebrow { color: #666; }
+.note { background: none; border-left-color: #999; }
+.chip { background: none; border: 1px solid #ccc; }
+.contact { background: #fff; color: #111; }
+.contact .eyebrow { color: #888; }
+.contact__title, .contact__sub, .contact__links a { color: #111; }
+.contact__links { border-top-color: #e2e2e2; }
+.contact__links li { border-bottom-color: #e2e2e2; }
+.contact__links span { color: #555; }
