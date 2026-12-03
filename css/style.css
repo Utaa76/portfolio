@@ -208,6 +208,8 @@ p { margin: 0 0 1em; }
 .meta > div { display: grid; grid-template-columns: 88px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
 .meta dt { font: 500 .7rem/1.9 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
 .meta dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.meta__link { color: rgb(var(--accent-rgb)); border-bottom: 1px solid rgba(var(--accent-rgb), .35); transition: border-color .2s; }
+.meta__link:hover { border-bottom-color: rgb(var(--accent-rgb)); }
 .chip { font: 400 .75rem/1 var(--mono); padding: 6px 9px; border-radius: 6px; border: 1px solid var(--line-2); color: var(--text); background: rgba(255, 255, 255, .02); }
 
 /* Figure — ABMIL */
