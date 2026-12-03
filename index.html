@@ -58,7 +58,8 @@
         <span>01 — IA médicale · ABMIL</span>
         <span>02 — Application VR · Unity</span>
         <span>03 — Annuaire virtuel · Web</span>
-        <span>04 — OpenMontage · IA générative</span>
+        <span>04 — Prédiction tennis · LightGBM</span>
+        <span>05 — OpenMontage · IA générative</span>
       </div>
     </section>
 
@@ -96,8 +97,8 @@
       <div class="wrap">
         <header class="section__head reveal">
           <p class="eyebrow">Projects</p>
-          <h2 id="projects-title">Quatre projets, quatre terrains.</h2>
-          <p class="section__sub">Recherche médicale, réalité virtuelle, produit client, automatisation par IA. Les schémas ci-dessous illustrent les principes techniques ; ce ne sont ni des captures ni des données réelles.</p>
+          <h2 id="projects-title">Cinq projets, cinq terrains.</h2>
+          <p class="section__sub">Recherche médicale, réalité virtuelle, produit client, data science sportive, automatisation par IA. Les schémas ci-dessous illustrent les principes techniques ; ce ne sont ni des captures ni des données réelles.</p>
         </header>
       </div>
 
@@ -297,13 +298,78 @@
       </article>
 
       <!-- Project 04 -->
-      <article class="project" style="--accent:#ffb84d; --accent-rgb:255,184,77" aria-labelledby="p4-title">
+      <article class="project" style="--accent:#c4e84d; --accent-rgb:196,232,77" aria-labelledby="p4-title">
         <div class="wrap project__inner">
           <header class="project__head reveal">
             <span class="project__num">04</span>
             <div>
+              <p class="project__tag">Projet personnel · 2025 – 2026</p>
+              <h3 id="p4-title">Prédire l'issue d'un match de tennis</h3>
+              <p class="project__lede">Un modèle de machine learning qui estime la probabilité de victoire de chaque joueur à partir de l'historique ATP, validé année par année sur des données jamais vues.</p>
+            </div>
+          </header>
+
+          <div class="project__body">
+            <div class="project__text reveal">
+              <h4>Contexte &amp; problème</h4>
+              <p>L'issue d'un match dépend de la forme du moment, de la surface, de la fatigue, des confrontations passées. Deux exigences structurent le projet. Chaque match doit être décrit uniquement avec ce qui était connu <em>avant</em> qu'il se joue, sans aucune fuite d'information. Et la qualité du modèle doit être mesurée face à une référence exigeante : les cotes du marché, qui condensent déjà une grande partie de l'information disponible.</p>
+
+              <h4>Ce que j'ai réalisé</h4>
+              <ul class="list">
+                <li>Feature engineering chronologique sur l'historique ATP : Elo global et par surface, avec un facteur K qui dépend du niveau du tournoi et du tour.</li>
+                <li>Variables de forme (taux de victoire global, par surface, sur les 5, 50 et 100 derniers matchs, par tournoi), de confrontations directes et de fatigue (jours de repos, sets joués au match précédent, matchs sur 7 jours).</li>
+                <li>Modèle LightGBM sur 19 variables, avec calibration des probabilités par la méthode de Platt.</li>
+                <li>Validation walk-forward de 2018 à 2024 : entraînement sur le passé, calibration sur l'année précédente, test sur l'année suivante.</li>
+                <li>Évaluation par AUC, Brier score, log loss, courbes de calibration et intervalles de confiance par bootstrap.</li>
+                <li>Comparaison avec d'autres approches (XGBoost, SGD).</li>
+                <li>API FastAPI et interface web pour obtenir une prédiction sur un match à venir, alimentée par une API de données tennis.</li>
+              </ul>
+
+              <h4>Résultats</h4>
+              <p>Sur la période walk-forward, l'AUC hors échantillon se situe entre 0,72 et 0,75 environ selon les années. J'ai ensuite confronté les probabilités du modèle aux cotes des bookmakers par simulation : hors échantillon, la stratégie n'est pas rentable (rendement moyen de −5,3 %, IC 95 % [−10,6 % ; −0,2 %]). Le modèle prédit correctement, mais pas mieux que le marché, dont le rapport de cotes reste d'ailleurs la variable la plus importante.</p>
+
+              <h4>Ce qui est intéressant techniquement</h4>
+              <p>La difficulté tient moins au modèle qu'à la rigueur de l'évaluation. Un découpage aléatoire aurait fait fuiter le futur dans l'entraînement et produit des scores flatteurs ; la validation walk-forward reproduit les conditions d'usage réelles. Ce projet m'a appris à ne pas faire confiance à un bon chiffre tant qu'il n'a pas été confronté à une référence solide. Modéliser la performance de joueurs à partir de données de matchs est aussi le type de problème que je souhaite aborder dans l'esport.</p>
+            </div>
+
+            <aside class="project__side reveal">
+              <figure class="fig">
+                <div class="fig__canvas">
+                  <div class="wf">
+                    <div class="wf__head"><span>Test</span><span>2015 → 2024</span><span>AUC</span></div>
+                    <ol class="wf__rows">
+                      <li><span>2018</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>0,72</b></li>
+                      <li><span>2019</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i><i></i></div><b>0,72</b></li>
+                      <li><span>2020</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i></div><b>0,75</b></li>
+                      <li><span>2021</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i></div><b>0,74</b></li>
+                      <li><span>2022</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i></div><b>0,75</b></li>
+                      <li><span>2023</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i></div><b>0,74</b></li>
+                      <li><span>2024</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i></div><b>0,75</b></li>
+                    </ol>
+                    <p class="wf__legend"><span><i class="tr"></i>Entraînement</span><span><i class="va"></i>Calibration</span><span><i class="te"></i>Test</span></p>
+                  </div>
+                </div>
+                <figcaption>Validation walk-forward. AUC hors échantillon par année de test, relevées sur les graphiques d'évaluation du projet (arrondies).</figcaption>
+              </figure>
+              <dl class="meta">
+                <div><dt>Cadre</dt><dd>Projet personnel</dd></div>
+                <div><dt>Période</dt><dd>2025 – 2026</dd></div>
+                <div><dt>Données</dt><dd>Historique ATP 2015 – 2026</dd></div>
+                <div><dt>Stack</dt><dd><span class="chip">Python</span><span class="chip">LightGBM</span><span class="chip">scikit-learn</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">FastAPI</span><span class="chip">JavaScript</span><span class="chip">Matplotlib</span></dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 05 -->
+      <article class="project" style="--accent:#ffb84d; --accent-rgb:255,184,77" aria-labelledby="p5-title">
+        <div class="wrap project__inner">
+          <header class="project__head reveal">
+            <span class="project__num">05</span>
+            <div>
               <p class="project__tag">Projet personnel · Expérimental</p>
-              <h3 id="p4-title">OpenMontage — automatiser la création vidéo par IA</h3>
+              <h3 id="p5-title">OpenMontage — automatiser la création vidéo par IA</h3>
               <p class="project__lede">Un workflow qui orchestre plusieurs outils d'IA générative pour produire des vidéos courtes destinées aux plateformes sociales.</p>
             </div>
           </header>
@@ -373,21 +439,24 @@
               <li><b>PyTorch</b><span>Projet 01</span></li>
               <li><b>Multiple Instance Learning</b><span>Projet 01</span></li>
               <li><b>Données médicales DICOM</b><span>Projet 01</span></li>
-              <li><b>IA générative &amp; intégration</b><span>Projet 04</span></li>
-              <li class="sec"><b>scikit-learn</b></li>
+              <li><b>LightGBM · gradient boosting</b><span>Projet 04</span></li>
+              <li><b>scikit-learn</b><span>Projet 04</span></li>
+              <li><b>Validation &amp; calibration de modèles</b><span>Projet 04</span></li>
+              <li><b>Analyse de données · pandas</b><span>Projets 01 · 04</span></li>
+              <li><b>IA générative &amp; intégration</b><span>Projet 05</span></li>
               <li class="sec"><b>Agents IA &amp; MCP</b></li>
-              <li class="sec"><b>Traitement &amp; analyse de données</b></li>
             </ul>
           </div>
           <div class="skills__col">
             <h3>Software Engineering</h3>
             <ul>
-              <li><b>Python</b><span>Projets 01 · 04</span></li>
+              <li><b>Python</b><span>Projets 01 · 04 · 05</span></li>
               <li><b>C#</b><span>Projet 02</span></li>
               <li><b>Développement d'applications</b><span>Projets 02 · 03</span></li>
               <li><b>PHP</b><span>Projet 03</span></li>
               <li><b>Design patterns</b><span>Projet 02</span></li>
-              <li><b>Automatisation de workflows</b><span>Projet 04</span></li>
+              <li><b>API REST · FastAPI</b><span>Projet 04</span></li>
+              <li><b>Automatisation de workflows</b><span>Projet 05</span></li>
               <li class="sec"><b>C++</b></li>
               <li class="sec"><b>Java</b></li>
               <li class="sec"><b>Scala</b></li>
@@ -398,7 +467,7 @@
             <h3>Frontend &amp; Product Design</h3>
             <ul>
               <li><b>Conception d'interfaces UI/UX</b><span>Projets 02 · 03</span></li>
-              <li><b>JavaScript</b><span>Projet 03</span></li>
+              <li><b>JavaScript</b><span>Projets 03 · 04</span></li>
               <li><b>Développement web</b><span>Projet 03</span></li>
               <li><b>Interaction en VR</b><span>Projet 02</span></li>
               <li class="sec"><b>React</b></li>
@@ -485,7 +554,7 @@
         <ul class="contact__links reveal">
           <li><span>E-mail</span><a href="mailto:yverdier.pro@gmail.com">yverdier.pro@gmail.com</a></li>
           <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/yanis-verdier" target="_blank" rel="noopener">linkedin.com/in/yanis-verdier</a></li>
-          <!-- GitHub : <li><span>GitHub</span><a href="https://github.com/…" target="_blank" rel="noopener">github.com/…</a></li> -->
+          <li><span>GitHub</span><a href="https://github.com/Utaa76" target="_blank" rel="noopener">github.com/Utaa76</a></li>
           <li><span>CV</span><a href="assets/CV-Yanis-Verdier.pdf" target="_blank" rel="noopener">Télécharger (PDF)</a></li>
         </ul>
       </div>

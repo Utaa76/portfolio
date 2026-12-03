@@ -11,7 +11,6 @@ assets/           CV et futurs visuels
 ```
 
 ## À compléter
-- **GitHub** : décommenter la ligne dans la section Contact de `index.html`.
 - **Visuels réels** (captures du jeu VR, de l'annuaire, d'OpenMontage) : déposer dans `assets/`
   et les insérer dans le `<aside class="project__side">` du projet concerné.
 
