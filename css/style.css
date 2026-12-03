@@ -183,8 +183,13 @@ em { font-style: italic; }
 /* Nom de catégorie : bien visible, numéro en petit au-dessus */
 .section__label {
   display: inline-flex; flex-direction: column; gap: 6px;
-  padding-top: 14px; border-top: 2px solid var(--ink);
-  align-self: start;
+  align-self: start; padding-top: 6px;
+}
+/* Trait vertical dans la gouttière, entre le nom de catégorie et le titre */
+.section__head > :last-child { position: relative; }
+.section__head > :last-child::before {
+  content: ""; position: absolute; left: -12px; top: 4px; bottom: 4px;
+  width: 2px; background: var(--ink); border-radius: 1px;
 }
 .section__num { font: 500 13px/1 var(--mono); color: var(--ink-3); }
 .section__name {
@@ -201,12 +206,19 @@ em { font-style: italic; }
 .project + .project { border-top: 1px solid var(--line); }
 .project__head { display: grid; grid-template-columns: 1fr 3fr; gap: 0 24px; align-items: start; }
 .project__num {
-  grid-column: 1; grid-row: 2 / span 2; align-self: start;
-  margin-top: calc(14px + 0.05em);
+  grid-column: 1; grid-row: 2 / span 2; align-self: start; justify-self: start;
+  margin-top: 22px; padding-top: 26px;
+  position: relative;
   font-size: clamp(72px, 9vw, 128px); font-weight: 600; line-height: .8;
   letter-spacing: -0.06em; color: var(--p);
   font-variant-numeric: tabular-nums;
   margin-left: -0.04em;
+}
+/* Trait de couleur au-dessus du numéro, plus long que le chiffre */
+.project__num::before {
+  content: ""; position: absolute; left: 0.04em; top: 0;
+  width: clamp(140px, 15vw, 220px); height: 3px; border-radius: 2px;
+  background: var(--p);
 }
 .project__kicker { grid-column: 2; color: var(--ink-3); }
 .project__title {
@@ -431,10 +443,9 @@ em { font-style: italic; }
 .timeline__edu h3 { color: var(--ink-2); }
 
 /* ---------- Contact ---------- */
-.contact__title {
-  font-size: clamp(36px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.045em;
-  max-width: 17ch; margin-top: 40px;
-}
+.contact__title { max-width: 20ch; }
+.contact .section__head { margin-bottom: 0; }
+.contact__lead, .contact__mail, .contact__links { margin-left: calc((100% - 24px) / 4 + 24px); }
 .contact__lead { color: var(--ink-3); margin-top: 24px; max-width: 52ch; font-size: 18px; }
 .contact__mail {
   display: inline-block; margin-top: clamp(40px, 6vw, 64px);
@@ -479,9 +490,12 @@ em { font-style: italic; }
   .nav__links { display: none; }
   .hero__grid { grid-template-columns: 1fr; align-items: start; }
   .section__head, .project__head, .project__body, .about { grid-template-columns: 1fr; }
-  .section__head { gap: 28px; }
+  .section__head { gap: 20px; }
+  .section__head > :last-child::before { display: none; }
+  .contact__lead, .contact__mail, .contact__links { margin-left: 0; }
   .project__title, .project__lede, .project__kicker { grid-column: 1; }
-  .project__num { grid-row: auto; font-size: 64px; margin: 0 0 20px; }
+  .project__num { grid-row: auto; font-size: 64px; margin: 0 0 20px; padding-top: 20px; }
+  .project__num::before { width: 120px; }
   .about__text, .about__side { grid-column: 1; grid-row: auto; }
   .about__side { padding: 0; display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 28px; align-items: end; }
   .facts { margin-top: 0; }

@@ -56,7 +56,8 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 .project + .project { break-before: page; }
 #projets > .wrap { display: none; } /* titre de section superflu en tête de page */
 .project__head { display: grid; grid-template-columns: 40mm 1fr !important; gap: 0 7mm; }
-.project__num { font-size: 48pt; grid-row: 2 / span 2 !important; grid-column: 1 !important; margin: 0 !important; }
+.project__num { font-size: 48pt; grid-row: 2 / span 2 !important; grid-column: 1 !important; margin: 3mm 0 0 !important; padding-top: 5mm; }
+.project__num::before { width: 34mm; height: 2px; }
 .project__kicker, .project__title, .project__lede { grid-column: 2 !important; }
 .project__title { font-size: 20pt; margin-top: 3mm; max-width: none; }
 .project__lede { font-size: 11pt; margin-top: 2mm; max-width: none; }
@@ -67,7 +68,9 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 .prose { max-width: none; }
 .prose h4 { margin: 5mm 0 2mm; font-size: 7.5pt; }
 .project__kicker, .panel__label, .spec dt, .facts dt { font-size: 7pt; }
-.section__label { padding-top: 2mm; border-top-width: 1.5px; }
+.section__label { padding-top: 0; }
+.section__head > :last-child::before { display: none; }
+.contact__lead, .contact__mail, .contact__links { margin-left: 0 !important; }
 .section__name { font-size: 13pt; }
 .section__num { font-size: 7pt; }
 .prose ul { gap: 1.5mm; }
@@ -110,7 +113,7 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 .timeline li div > p:last-child { font-size: 9pt; }
 
 /* Contact */
-.contact__title { font-size: 24pt; margin-top: 4mm; }
+.contact__title { font-size: 24pt !important; margin-top: 2mm; }
 .contact__lead { font-size: 11pt; }
 .contact__mail { font-size: 16pt; margin-top: 8mm; }
 .contact__links { margin-top: 6mm; font-size: 10pt; }
