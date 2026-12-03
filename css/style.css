@@ -71,6 +71,12 @@ em { font-style: italic; }
 }
 .skip:focus { top: 16px; }
 
+/* Petits titres : Geist en capitales espacées */
+.label, .project__kicker, .panel__label, .prose h4, .spec dt, .facts dt {
+  font-family: var(--sans); font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .09em; line-height: 1.4;
+}
+
 /* ---------- Boutons et liens ---------- */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
@@ -171,10 +177,20 @@ em { font-style: italic; }
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(80px, 12vw, 144px); border-top: 1px solid var(--line); }
 .section__head {
-  display: grid; grid-template-columns: 1fr 3fr; gap: 24px; align-items: baseline;
+  display: grid; grid-template-columns: 1fr 3fr; gap: 24px; align-items: start;
   margin-bottom: clamp(48px, 7vw, 88px);
 }
-.section__label { color: var(--ink-3); }
+/* Nom de catégorie : bien visible, numéro en petit au-dessus */
+.section__label {
+  display: inline-flex; flex-direction: column; gap: 6px;
+  padding-top: 14px; border-top: 2px solid var(--ink);
+  align-self: start;
+}
+.section__num { font: 500 13px/1 var(--mono); color: var(--ink-3); }
+.section__name {
+  font-size: clamp(28px, 3vw, 38px); font-weight: 600; line-height: 1.05;
+  letter-spacing: -0.025em; color: var(--ink);
+}
 .section__title {
   font-size: clamp(34px, 5vw, 60px); line-height: 1.04; letter-spacing: -0.04em; max-width: 18ch;
 }
@@ -183,12 +199,16 @@ em { font-style: italic; }
 /* ---------- Projets ---------- */
 .project { padding-block: clamp(64px, 9vw, 112px); }
 .project + .project { border-top: 1px solid var(--line); }
-.project__head { display: grid; grid-template-columns: 1fr 3fr; gap: 12px 24px; }
-.project__kicker { grid-column: 1 / -1; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
-.project__n {
-  color: var(--p); border: 1px solid color-mix(in srgb, var(--p) 40%, transparent);
-  border-radius: 999px; padding: 2px 9px;
+.project__head { display: grid; grid-template-columns: 1fr 3fr; gap: 0 24px; align-items: start; }
+.project__num {
+  grid-column: 1; grid-row: 2 / span 2; align-self: start;
+  margin-top: calc(14px + 0.05em);
+  font-size: clamp(72px, 9vw, 128px); font-weight: 600; line-height: .8;
+  letter-spacing: -0.06em; color: var(--p);
+  font-variant-numeric: tabular-nums;
+  margin-left: -0.04em;
 }
+.project__kicker { grid-column: 2; color: var(--ink-3); }
 .project__title {
   grid-column: 2; margin-top: 14px;
   font-size: clamp(30px, 4.2vw, 52px); line-height: 1.05; letter-spacing: -0.04em; max-width: 20ch;
@@ -199,7 +219,7 @@ em { font-style: italic; }
 
 /* Fiche technique */
 .spec dl { position: sticky; top: 88px; display: grid; gap: 18px; padding-right: 16px; }
-.spec dt { font: 500 11.5px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-4); margin-bottom: 5px; }
+.spec dt { color: var(--ink-4); margin-bottom: 5px; }
 .spec dd { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.45; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tags li {
@@ -210,7 +230,6 @@ em { font-style: italic; }
 /* Texte courant */
 .prose { max-width: 68ch; }
 .prose h4 {
-  font: 500 11.5px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em;
   color: var(--p); margin: 36px 0 12px;
 }
 .prose h4:first-child { margin-top: 0; }
@@ -364,8 +383,24 @@ em { font-style: italic; }
 /* ---------- Profil ---------- */
 .about { display: grid; grid-template-columns: 1fr 3fr; gap: 24px; }
 .about__text { grid-column: 2; grid-row: 1; max-width: 62ch; }
-.facts { grid-column: 1; grid-row: 1; display: grid; gap: 22px; align-content: start; padding-right: 16px; }
-.facts dt { color: var(--ink-4); text-transform: uppercase; letter-spacing: .06em; font-size: 11.5px; margin-bottom: 5px; }
+.about__side { grid-column: 1; grid-row: 1; padding-right: 16px; }
+.facts { display: grid; gap: 22px; align-content: start; margin-top: 36px; }
+
+/* Portrait détouré : posé sur un fond de panneau, la tête dépasse du cadre */
+.portrait { position: relative; margin: 0; max-width: 300px; padding-top: 8px; }
+.portrait::before {
+  content: ""; position: absolute; inset: 24% 0 0; z-index: 0;
+  border-radius: var(--r-lg); border: 1px solid var(--line);
+  background:
+    radial-gradient(90% 70% at 50% 100%, rgba(12, 13, 15, .07), transparent 70%),
+    linear-gradient(180deg, #efefec, #e1e1dc);
+}
+.portrait img {
+  position: relative; z-index: 1; width: 100%; height: auto;
+  border-radius: 0 0 var(--r-lg) var(--r-lg);
+  filter: saturate(.92) contrast(1.02);
+}
+.facts dt { color: var(--ink-4); margin-bottom: 5px; }
 .facts dd { margin: 0; color: var(--ink); font-size: 15px; line-height: 1.45; }
 .facts dd span { color: var(--ink-3); font-size: 14px; }
 
@@ -398,7 +433,7 @@ em { font-style: italic; }
 /* ---------- Contact ---------- */
 .contact__title {
   font-size: clamp(36px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.045em;
-  max-width: 17ch; margin-top: 28px;
+  max-width: 17ch; margin-top: 40px;
 }
 .contact__lead { color: var(--ink-3); margin-top: 24px; max-width: 52ch; font-size: 18px; }
 .contact__mail {
@@ -444,9 +479,13 @@ em { font-style: italic; }
   .nav__links { display: none; }
   .hero__grid { grid-template-columns: 1fr; align-items: start; }
   .section__head, .project__head, .project__body, .about { grid-template-columns: 1fr; }
-  .project__title, .project__lede { grid-column: 1; }
-  .about__text, .facts { grid-column: 1; grid-row: auto; }
-  .facts { grid-template-columns: repeat(2, 1fr); padding: 0; }
+  .section__head { gap: 28px; }
+  .project__title, .project__lede, .project__kicker { grid-column: 1; }
+  .project__num { grid-row: auto; font-size: 64px; margin: 0 0 20px; }
+  .about__text, .about__side { grid-column: 1; grid-row: auto; }
+  .about__side { padding: 0; display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 28px; align-items: end; }
+  .facts { margin-top: 0; }
+  .portrait { max-width: 220px; }
   .spec dl { position: static; grid-template-columns: repeat(2, 1fr); padding: 0 0 8px; }
   .skills { grid-template-columns: 1fr; }
   .timeline li { grid-template-columns: 1fr; gap: 6px; }
@@ -462,6 +501,8 @@ em { font-style: italic; }
   .flow--5 .flow__step:nth-child(2n)::after { display: none; }
   .pipe, .steps { grid-template-columns: 1fr; }
   .spec dl, .facts, .stats { grid-template-columns: 1fr; }
+  .about__side { grid-template-columns: 1fr; }
+  .portrait { max-width: 240px; }
   .skillset li { flex-direction: column; gap: 2px; }
   .skillset li small { text-align: left; }
   .hero__actions .btn { flex: 1; justify-content: center; }

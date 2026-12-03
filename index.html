@@ -81,7 +81,7 @@
     <section class="section" id="projets" aria-labelledby="projets-title">
       <div class="wrap">
         <header class="section__head" data-reveal>
-          <p class="section__label mono">01 — Projets</p>
+          <p class="section__label"><span class="section__num">01</span><span class="section__name">Projets</span></p>
           <h2 class="section__title" id="projets-title">Cinq projets, du modèle au produit.</h2>
         </header>
       </div>
@@ -90,7 +90,8 @@
       <article class="project" id="p-cytologie" style="--p: var(--c-cyto)" aria-labelledby="p1-title">
         <div class="wrap">
           <header class="project__head" data-reveal>
-            <p class="project__kicker mono"><span class="project__n">01</span>Projet d'équipe · CHU de Caen × ENSICAEN</p>
+            <p class="project__num" aria-hidden="true">01</p>
+            <p class="project__kicker">Projet d'équipe · CHU de Caen × ENSICAEN</p>
             <h3 class="project__title" id="p1-title">Analyse de lames de cytologie par deep learning</h3>
             <p class="project__lede">Classer des lames de cytologie et localiser les zones qui portent la prédiction, à partir d'images numérisées de très grande dimension.</p>
           </header>
@@ -157,14 +158,15 @@
       <article class="project" id="p-tennis" style="--p: var(--c-tennis)" aria-labelledby="p2-title">
         <div class="wrap">
           <header class="project__head" data-reveal>
-            <p class="project__kicker mono"><span class="project__n">02</span>Projet personnel · 2025 – 2026</p>
+            <p class="project__num" aria-hidden="true">02</p>
+            <p class="project__kicker">Projet personnel · 2025 – 2026</p>
             <h3 class="project__title" id="p2-title">Prédiction de matchs de tennis ATP</h3>
             <p class="project__lede">Estimer la probabilité de victoire de chaque joueur, valider le modèle sur des saisons qu'il n'a jamais vues, puis le confronter aux cotes du marché.</p>
           </header>
 
           <figure class="panel panel--split" data-reveal>
             <div class="wf">
-              <p class="panel__label mono">Validation walk-forward</p>
+              <p class="panel__label">Validation walk-forward</p>
               <div class="wf__grid" data-walkforward aria-hidden="true"></div>
               <ul class="legend mono" aria-hidden="true">
                 <li><i class="k k--train"></i>Entraînement</li>
@@ -173,7 +175,7 @@
               </ul>
             </div>
             <div class="auc">
-              <p class="panel__label mono">AUC hors échantillon</p>
+              <p class="panel__label">AUC hors échantillon</p>
               <svg class="chart" viewBox="0 0 580 230" role="img" aria-labelledby="auc-title">
                 <title id="auc-title">AUC hors échantillon par année de test, de 2018 à 2024 : environ 0,72, 0,72, 0,75, 0,74, 0,75, 0,74, 0,75.</title>
                 <g class="chart__grid">
@@ -231,13 +233,14 @@
       <article class="project" id="p-vr" style="--p: var(--c-vr)" aria-labelledby="p3-title">
         <div class="wrap">
           <header class="project__head" data-reveal>
-            <p class="project__kicker mono"><span class="project__n">03</span>Stage de 16 semaines · Ulster University, Derry</p>
+            <p class="project__num" aria-hidden="true">03</p>
+            <p class="project__kicker">Stage de 16 semaines · Ulster University, Derry</p>
             <h3 class="project__title" id="p3-title">Jeu de mots éducatif en réalité virtuelle</h3>
             <p class="project__lede">Développer une application éducative en VR, des mécaniques de jeu jusqu'à la préparation de sa publication sur Meta Quest.</p>
           </header>
 
           <figure class="panel" data-reveal>
-            <p class="panel__label mono">Organisation du développement</p>
+            <p class="panel__label">Organisation du développement</p>
             <svg class="git" viewBox="0 0 900 190" role="img" aria-labelledby="git-title">
               <title id="git-title">Schéma : une branche principale, des branches de fonctionnalités et de correction fusionnées au fil du stage, jusqu'à un build Meta Quest.</title>
               <path class="git__main" d="M20 60 H790"/>
@@ -296,7 +299,8 @@
       <article class="project" id="p-wavely" style="--p: var(--c-wavely)" aria-labelledby="p4-title">
         <div class="wrap">
           <header class="project__head" data-reveal>
-            <p class="project__kicker mono"><span class="project__n">04</span>Projet personnel expérimental · 2026</p>
+            <p class="project__num" aria-hidden="true">04</p>
+            <p class="project__kicker">Projet personnel expérimental · 2026</p>
             <h3 class="project__title" id="p4-title">Wavely, production de vidéos courtes par agents IA</h3>
             <p class="project__lede">Un pipeline qui produit des vidéos verticales, de l'idée à la publication, en orchestrant plusieurs agents et outils d'IA générative.</p>
           </header>
@@ -354,7 +358,8 @@
       <article class="project" id="p-annuaire" style="--p: var(--c-annuaire)" aria-labelledby="p5-title">
         <div class="wrap">
           <header class="project__head" data-reveal>
-            <p class="project__kicker mono"><span class="project__n">05</span>Stage développeur logiciel · Transdev Le Havre</p>
+            <p class="project__num" aria-hidden="true">05</p>
+            <p class="project__kicker">Stage développeur logiciel · Transdev Le Havre</p>
             <h3 class="project__title" id="p5-title">Annuaire virtuel</h3>
             <p class="project__lede">Remplacer un annuaire vieillissant par un outil moderne, synchronisé automatiquement avec les autres outils de l'entreprise, du recueil du besoin à la démonstration.</p>
           </header>
@@ -401,8 +406,8 @@
     <section class="section" id="profil" aria-labelledby="profil-title">
       <div class="wrap">
         <header class="section__head" data-reveal>
-          <p class="section__label mono">02 — Profil</p>
-          <h2 class="section__title" id="profil-title">Entre l'IA et le logiciel.</h2>
+          <p class="section__label"><span class="section__num">02</span><span class="section__name">Profil</span></p>
+          <h2 class="section__title" id="profil-title">Enchanté, moi c'est Yanis.</h2>
         </header>
         <div class="about">
           <div class="about__text prose prose--lg" data-reveal>
@@ -410,13 +415,18 @@
             <p>J'aime autant le développement logiciel et la conception d'interfaces. Les deux se rejoignent dans ce qui m'intéresse le plus : intégrer des modèles dans des applications et des processus existants, pour aider les gens à prendre de meilleures décisions.</p>
             <p>À terme, je vise en priorité des postes d'ingénieur IA, avec une évolution vers l'expertise technique et l'architecture de solutions. Je m'intéresse en particulier à ce que l'IA et l'exploitation des données peuvent apporter à des problématiques concrètes. Mes expériences professionnelles se résument à des stages : je souhaite démarrer ma carrière avec ce stage de fin d'études.</p>
           </div>
-          <dl class="facts" data-reveal>
-            <div><dt class="mono">Formation</dt><dd>ENSICAEN, diplôme d'ingénieur<br><span>Spécialité ISIA · 2024 – 2027</span></dd></div>
-            <div><dt class="mono">Avant</dt><dd>DUT Informatique<br><span>Major de promotion en 1<sup>re</sup> année · 2022 – 2024</span></dd></div>
-            <div><dt class="mono">Langues</dt><dd>Anglais, TOEIC 955<br><span>Espagnol, niveau scolaire</span></dd></div>
-            <div><dt class="mono">Objectif</dt><dd>Ingénieur IA / logiciel<br><span>IA et données appliquées, notamment à l'esport</span></dd></div>
-            <div><dt class="mono">Basé à</dt><dd>Caen</dd></div>
+          <aside class="about__side" data-reveal>
+            <figure class="portrait">
+              <img src="assets/portrait.webp" width="450" height="670" alt="Portrait de Yanis Verdier" loading="lazy" decoding="async">
+            </figure>
+          <dl class="facts">
+            <div><dt>Formation</dt><dd>ENSICAEN, diplôme d'ingénieur<br><span>Spécialité ISIA · 2024 – 2027</span></dd></div>
+            <div><dt>Avant</dt><dd>DUT Informatique<br><span>Major de promotion en 1<sup>re</sup> année · 2022 – 2024</span></dd></div>
+            <div><dt>Langues</dt><dd>Anglais, TOEIC 955<br><span>Espagnol, niveau scolaire</span></dd></div>
+            <div><dt>Objectif</dt><dd>Ingénieur IA / logiciel<br><span>IA et données appliquées, notamment à l'esport</span></dd></div>
+            <div><dt>Basé en</dt><dd>Normandie</dd></div>
           </dl>
+          </aside>
         </div>
       </div>
     </section>
@@ -425,7 +435,7 @@
     <section class="section" id="competences" aria-labelledby="competences-title">
       <div class="wrap">
         <header class="section__head" data-reveal>
-          <p class="section__label mono">03 — Compétences</p>
+          <p class="section__label"><span class="section__num">03</span><span class="section__name">Compétences</span></p>
           <div>
             <h2 class="section__title" id="competences-title">Ce que j'utilise, et où.</h2>
             <p class="section__sub">Pas de jauges : chaque compétence renvoie aux projets où je l'ai mise en œuvre.</p>
@@ -482,7 +492,7 @@
     <section class="section" id="parcours" aria-labelledby="parcours-title">
       <div class="wrap">
         <header class="section__head" data-reveal>
-          <p class="section__label mono">04 — Parcours</p>
+          <p class="section__label"><span class="section__num">04</span><span class="section__name">Parcours</span></p>
           <h2 class="section__title" id="parcours-title">Expériences et formation.</h2>
         </header>
         <ol class="timeline">
@@ -516,7 +526,7 @@
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <p class="section__label mono" data-reveal>05 — Contact</p>
+        <p class="section__label" data-reveal><span class="section__num">05</span><span class="section__name">Contact</span></p>
         <h2 class="contact__title" id="contact-title" data-reveal>Un projet autour de l'IA, de la donnée ou du jeu vidéo ? Parlons-en.</h2>
         <p class="contact__lead" data-reveal>Je suis ouvert aux échanges sur des projets technologiques, d'intelligence artificielle, de data science ou de gaming.</p>
         <a class="contact__mail" href="mailto:yverdier.pro@gmail.com" data-reveal>yverdier.pro@gmail.com</a>

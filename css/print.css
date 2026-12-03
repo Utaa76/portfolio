@@ -44,7 +44,7 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 /* Sections */
 .section { padding: 0; border: 0; }
 .section__head { display: block; margin-bottom: 7mm; }
-.section__label { margin-bottom: 2mm; }
+.section__label { margin-bottom: 4mm; }
 .section__title { font-size: 22pt; max-width: none; }
 .section__sub { margin-top: 2mm; }
 
@@ -55,7 +55,9 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 .project { padding: 0; border: 0 !important; }
 .project + .project { break-before: page; }
 #projets > .wrap { display: none; } /* titre de section superflu en tête de page */
-.project__head { display: block; }
+.project__head { display: grid; grid-template-columns: 40mm 1fr !important; gap: 0 7mm; }
+.project__num { font-size: 48pt; grid-row: 2 / span 2 !important; grid-column: 1 !important; margin: 0 !important; }
+.project__kicker, .project__title, .project__lede { grid-column: 2 !important; }
 .project__title { font-size: 20pt; margin-top: 3mm; max-width: none; }
 .project__lede { font-size: 11pt; margin-top: 2mm; max-width: none; }
 .project__body { grid-template-columns: 42mm 1fr; gap: 7mm; margin-top: 7mm; }
@@ -64,6 +66,10 @@ body { background: #fff; font-size: 10pt; line-height: 1.5; }
 .tags li { font-size: 7.5pt; padding: 2px 6px; }
 .prose { max-width: none; }
 .prose h4 { margin: 5mm 0 2mm; font-size: 7.5pt; }
+.project__kicker, .panel__label, .spec dt, .facts dt { font-size: 7pt; }
+.section__label { padding-top: 2mm; border-top-width: 1.5px; }
+.section__name { font-size: 13pt; }
+.section__num { font-size: 7pt; }
 .prose ul { gap: 1.5mm; }
 .stats { margin-top: 4mm; }
 .stats > div { padding: 3mm 4mm; }
@@ -114,12 +120,15 @@ a.ext::after { content: " — " attr(href); color: var(--ink-3); font: 8pt var(-
 .link { background: none; }
 
 /* Une page A4 fait ~680 px de large : on neutralise les règles mobiles du site. */
-.project__head, .section__head { grid-template-columns: 1fr !important; }
+.section__head { grid-template-columns: 1fr !important; }
 .project__body { grid-template-columns: 40mm 1fr !important; }
 .spec dl { grid-template-columns: 1fr !important; }
 .about { grid-template-columns: 45mm 1fr !important; }
 .about__text { grid-column: 2 !important; grid-row: 1 !important; }
-.facts { grid-column: 1 !important; grid-row: 1 !important; }
+.about__side { grid-column: 1 !important; grid-row: 1 !important; display: block !important; padding: 0 !important; }
+.facts { margin-top: 6mm !important; }
+.portrait { max-width: 42mm !important; }
+.portrait img { filter: none; }
 .timeline li { grid-template-columns: 32mm 1fr 18mm !important; gap: 5mm; }
 .timeline__link { text-align: right !important; margin: 0 !important; }
 .index__d { display: block; }
