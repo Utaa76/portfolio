@@ -43,10 +43,10 @@
     <section class="hero" id="top">
       <div class="hero__grid" aria-hidden="true"></div>
       <div class="wrap hero__inner">
-        <p class="kicker reveal">Élève ingénieur · ENSICAEN — Informatique, Image &amp; Son</p>
+        <p class="kicker reveal">Élève ingénieur · ENSICAEN — Image, Son &amp; Intelligence Artificielle</p>
         <h1 class="hero__name reveal">Yanis Verdier</h1>
         <p class="hero__tagline reveal">Building intelligent systems<br>and meaningful digital experiences.</p>
-        <p class="hero__status reveal"><span class="dot"></span><span>Recherche un stage de 6 mois à partir du 1<sup>er</sup> mars 2027</span></p>
+        <p class="hero__status reveal"><span class="dot"></span><span>Recherche un stage de 6 mois à partir de fin février / début mars 2027</span></p>
         <p class="hero__lede reveal">Spécialisé en intelligence artificielle — deep learning, computer vision, data science — avec un goût affirmé pour le développement logiciel et la conception de produits.</p>
         <div class="hero__cta reveal">
           <a class="btn btn--primary" href="#projects">Voir les projets <span aria-hidden="true">→</span></a>
@@ -67,15 +67,15 @@
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="eyebrow">About</p>
+          <p class="eyebrow">À propos</p>
           <h2 id="about-title">Entre l'IA et l'ingénierie logicielle.</h2>
         </header>
         <div class="about">
           <div class="about__text reveal">
-            <p class="lead">Je termine mon cursus d'ingénieur à l'ENSICAEN, dans la spécialité ISIA — Informatique, Image et Son, après un DUT Informatique. Mon domaine de spécialisation est l'intelligence artificielle.</p>
+            <p class="lead">Je termine mon cursus d'ingénieur à l'ENSICAEN, dans la spécialité ISIA — Image, Son et Intelligence Artificielle, après un DUT Informatique. Mon domaine de spécialisation est l'intelligence artificielle.</p>
             <p>Ce qui m'intéresse, c'est le moment où un modèle quitte le notebook pour devenir un outil. Intégrer l'IA dans des applications et des workflows existants, pour augmenter les capacités humaines et faciliter la prise de décision, plutôt que d'en faire une fin en soi.</p>
             <p>C'est pour cela que je cultive deux compétences en parallèle : le machine learning — de la préparation des données à l'interprétation des modèles — et le développement logiciel, de l'architecture jusqu'à l'interface. Une solution n'est utile que si quelqu'un peut s'en servir.</p>
-            <p>À terme, je vise des postes d'ingénieur IA ou logiciel, avec une évolution vers l'expertise technique et l'architecture de solutions. Je m'intéresse en particulier à ce que l'IA et l'exploitation des données peuvent apporter à l'esport. Je n'y ai pas encore d'expérience professionnelle — c'est un secteur que je souhaite rejoindre.</p>
+            <p>À terme, je vise en priorité des postes d'ingénieur IA, avec une évolution vers l'expertise technique et l'architecture de solutions. Je m'intéresse en particulier à ce que l'IA et l'exploitation des données peuvent apporter à des problématiques concrètes. Mes expériences professionnelles se résument à des stages : je souhaite démarrer ma carrière avec ce stage de fin d'études.</p>
           </div>
           <aside class="about__facts reveal" aria-label="En bref">
             <dl>
@@ -84,7 +84,7 @@
               <div><dt>Spécialisation</dt><dd>Intelligence artificielle</dd></div>
               <div><dt>Centres d'intérêt</dt><dd>Deep learning · Computer vision · Data science · IA générative · Produit &amp; UX</dd></div>
               <div><dt>Langues</dt><dd>Anglais — TOEIC 955<br><span class="muted">Espagnol — niveau scolaire</span></dd></div>
-              <div><dt>Disponibilité</dt><dd>Stage de 6 mois dès le 1<sup>er</sup> mars 2027</dd></div>
+              <div><dt>Disponibilité</dt><dd>Stage de 6 mois dès fin février / début mars 2027</dd></div>
               <div><dt>Objectif</dt><dd>Ingénieur IA / logiciel — IA &amp; data appliquées, notamment à l'esport</dd></div>
             </dl>
           </aside>
@@ -117,10 +117,10 @@
           <div class="project__body">
             <div class="project__text reveal">
               <h4>Contexte &amp; problème</h4>
-              <p>Une lame de cytologie numérisée (Whole Slide Image) pèse plusieurs gigapixels : impossible de la donner telle quelle à un réseau de neurones. Et l'étiquette disponible porte généralement sur la lame entière, pas sur chaque région. Il faut donc apprendre à partir de supervision faible, tout en rendant la décision lisible pour un praticien.</p>
+              <p>Une lame de cytologie numérisée (Whole Slide Image) pèse plusieurs gigapixels : impossible de la donner telle quelle à un réseau de neurones. De plus, l'étiquette disponible porte généralement sur la lame entière, pas sur chaque région. Il faut donc apprendre à partir de supervision faible, tout en rendant la décision lisible pour un praticien.</p>
 
               <h4>Approche</h4>
-              <p>Le cadre retenu est le <em>Multiple Instance Learning</em> : la lame est vue comme un « sac » de tuiles. Chaque tuile est encodée en vecteur par un modèle de fondation de type CROWN, puis un réseau ABMIL (<em>Attention-Based MIL</em>) apprend à pondérer ces tuiles et à agréger leurs représentations pour produire une prédiction au niveau de la lame.</p>
+              <p>Le cadre retenu est le <em>Multiple Instance Learning</em> : la lame est vue comme un « sac » de tuiles. Chaque tuile est encodée en vecteur par un modèle de fondation — ici CROWN — puis un réseau ABMIL (<em>Attention-Based MIL</em>) apprend à pondérer ces tuiles et à agréger leurs représentations pour produire une prédiction au niveau de la lame.</p>
 
               <h4>Ma contribution</h4>
               <p class="muted small">Projet mené en équipe. J'ai contribué aux travaux suivants :</p>
@@ -257,7 +257,7 @@
           <div class="project__body">
             <div class="project__text reveal">
               <h4>Contexte &amp; problème</h4>
-              <p>Un client avait besoin d'un annuaire virtuel adapté à ses usages. Le défi n'était pas seulement technique : il fallait comprendre un besoin fonctionnel, le traduire en interface, et livrer une solution que les utilisateurs finaux puissent prendre en main sans effort.</p>
+              <p>L'entreprise utilisait un annuaire virtuel rudimentaire, qui n'était plus à jour. L'objectif : développer un annuaire plus moderne, mis à jour automatiquement par synchronisation avec les autres outils de l'entreprise. Le défi n'était pas seulement technique : il fallait comprendre un besoin fonctionnel, le traduire en interface, et livrer une solution que les utilisateurs finaux puissent prendre en main sans effort.</p>
 
               <h4>Ma contribution</h4>
               <ul class="list">
@@ -531,7 +531,7 @@
             <div class="timeline__what">
               <h3>Diplôme d'ingénieur — spécialité ISIA</h3>
               <p class="timeline__org">ENSICAEN — École nationale supérieure d'ingénieurs de Caen</p>
-              <p>Informatique, Image et Son. Spécialisation en intelligence artificielle, image et son ; architecture logicielle ; gestion de projet (agilité, Git).</p>
+              <p>Image, Son et Intelligence Artificielle. Spécialisation en intelligence artificielle ; architecture logicielle ; gestion de projet (agilité, Git).</p>
             </div>
           </li>
           <li class="reveal">
