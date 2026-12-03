@@ -1,99 +1,142 @@
-/* Print / PDF — a document layout, not a screenshot. Loaded with media="print". */
-@page { size: A4; margin: 16mm 16mm 18mm; }
+/* ==========================================================================
+   Version imprimable / PDF
+   Mise en page de document A4 : couverture, un projet par page,
+   puis profil, compétences, parcours et contact.
+   ========================================================================== */
+
+@page { size: A4; margin: 16mm 15mm 16mm; }
 
 :root {
-  --bg: #fff; --bg-2: #fff; --bg-3: #fff;
-  --text: #111; --muted: #444; --dim: #777;
-  --line: #e2e2e2; --line-2: #cfcfcf;
-}
-html, body { background: #fff !important; color: #111; font-size: 10pt; line-height: 1.5; }
-* { box-shadow: none !important; text-shadow: none !important; animation: none !important; transition: none !important; }
-.js .reveal { opacity: 1 !important; transform: none !important; }
-
-.nav, .skip, .hero__grid, .hero__cta, .hero__index, .footer, .link, [data-print], .fig { display: none !important; }
-
-.wrap { max-width: none; padding: 0; }
-.section, .project { padding: 0; border: 0; }
-.section { margin-top: 10mm; }
-.project::before { display: none; }
-
-/* Header block */
-.hero { min-height: 0; padding: 0 0 6mm; border-bottom: 2px solid #111; display: block; }
-.kicker { margin-bottom: 4mm; color: #555; }
-.hero__name { font-size: 30pt; margin-bottom: 3mm; letter-spacing: -.04em; }
-.hero__tagline { font-size: 13pt; color: #333; margin-bottom: 3mm; max-width: none; }
-.hero__status { border: 1px solid #bbb; background: none; font-size: 9pt; padding: 1.5mm 3mm; margin-bottom: 3mm; }
-.dot { background: #16a34a; box-shadow: none; }
-.hero__lede { margin: 0; font-size: 10pt; max-width: none; }
-.hero::after {
-  content: "yverdier.pro@gmail.com  ·  linkedin.com/in/yanis-verdier  ·  github.com/Utaa76";
-  display: block; margin-top: 3mm; font: 400 8.5pt var(--mono); color: #555;
+  --bg: #fff;
+  --bg-1: #f6f6f4;
+  --bg-2: #ededea;
+  --line: #e2e2de;
+  --line-2: #cfcfca;
+  --ink: #0c0d0f;
+  --ink-2: #2b2e33;
+  --ink-3: #555960;
+  --ink-4: #7d8188;
+  --wrap: none;
+  --gutter: 0;
 }
 
-.eyebrow { margin-bottom: 2mm; color: #888; }
-.section h2 { font-size: 16pt; letter-spacing: -.02em; }
-.section__head { margin-bottom: 5mm; max-width: none; }
-.section__sub { font-size: 9pt; margin-top: 2mm; }
+* { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+html { scroll-behavior: auto; }
+body { background: #fff; font-size: 10pt; line-height: 1.5; }
+.mono { font-size: 8pt; }
 
-.about { grid-template-columns: 1.5fr 1fr; gap: 8mm; }
-.about__text p, .about__text .lead { font-size: 10pt; color: #333; }
-.about__facts dl > div { grid-template-columns: 26mm 1fr; padding: 2mm 0; gap: 3mm; }
-.about__facts dd { font-size: 9pt; }
+/* Tout est visible, sans animation */
+.js [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+.js .chart__line { stroke-dashoffset: 0 !important; transition: none !important; }
+.js .viz--attn b { transform: none !important; transition: none !important; }
 
-/* Projects: one per page */
-.section--projects { break-before: page; }
-.project { break-before: page; }
-.section--projects > .wrap + .project { break-before: auto; margin-top: 4mm; }
-.project__head { grid-template-columns: 18mm 1fr; gap: 4mm; margin-bottom: 6mm; max-width: none; }
-.project__num { font-size: 26pt; color: rgb(var(--accent-rgb)); }
-.project h3 { font-size: 17pt; margin-bottom: 2mm; }
-.project__lede { font-size: 10.5pt; color: #333; }
-.project__tag { color: #666; margin-bottom: 2mm; }
-.project__body { grid-template-columns: 1fr 52mm; gap: 8mm; padding-left: 22mm; }
-.project__side { position: static; }
-.project__text h4 { margin: 5mm 0 2mm; color: #111; }
-.project__text p { color: #333; }
-.list li { color: #111; font-size: 9.5pt; padding: 1.2mm 0 1.2mm 5mm; border-color: #eee; }
-.list li::before { top: 3.4mm; }
-.note { background: none; border-left-color: #999; color: #555; font-size: 8.5pt; margin-top: 4mm; }
-.meta > div { grid-template-columns: 1fr; gap: 1mm; padding: 2mm 0; font-size: 9pt; }
-.chip { border-color: #ccc; color: #222; background: none; padding: 1mm 1.6mm; font-size: 7.5pt; }
+.nav, .skip, .hero__actions, .index, .footer, .contact__links li:has(button), .contact__links li:has([download]) { display: none !important; }
+.print-only { display: block; }
 
-#skills { break-before: page; }
-.skills { grid-template-columns: repeat(4, 1fr); }
-.skills__col, .skills__col + .skills__col { padding: 4mm 3mm 0; border-top: 0; }
-.skills__col:first-child { padding-left: 0; }
-.skills h3 { font-size: 10pt; margin-bottom: 3mm; }
-.skills li { font-size: 8.5pt; padding: 1.2mm 0; }
-.skills li span { font-size: 7pt; }
-.skills__legend { margin-top: 4mm; }
-.lg--a { background: #111; }
+/* Couverture */
+.hero { padding: 40mm 0 0; min-height: 0; }
+.hero__name { font-size: 54pt; margin-top: 10mm; }
+.hero__grid { display: block; margin-top: 10mm; }
+.hero__tagline { font-size: 20pt; max-width: 22ch; }
+.hero__role { margin-top: 8mm; font-size: 11pt; max-width: 60ch; }
+.print-contact { margin-top: 10mm; padding-top: 4mm; border-top: 1px solid var(--line); font: 9pt/1.4 var(--mono); color: var(--ink-3); }
 
-.timeline li { grid-template-columns: 34mm 1fr; gap: 6mm; padding: 3.5mm 0; break-inside: avoid; }
-.timeline h3 { font-size: 11pt; margin-bottom: 1mm; }
-.timeline__org { margin-bottom: 1.5mm; font-size: 9pt; }
-.timeline__what p:not(.timeline__org) { font-size: 9pt; }
+/* Sections */
+.section { padding: 0; border: 0; }
+.section__head { display: block; margin-bottom: 7mm; }
+.section__label { margin-bottom: 2mm; }
+.section__title { font-size: 22pt; max-width: none; }
+.section__sub { margin-top: 2mm; }
 
-.contact { break-inside: avoid; }
-.contact__title { font-size: 20pt !important; margin-bottom: 3mm; }
-.contact__sub { margin-bottom: 4mm; font-size: 10pt; }
-.contact__links li { grid-template-columns: 26mm 1fr; padding: 2mm 0; }
-.contact__links a { font-size: 10pt; background: none; }
+#projets, #profil, #parcours, #contact { break-before: page; }
+#competences { margin-top: 12mm; break-inside: avoid; }
 
-h2, h3, h4 { break-after: avoid; }
-p, li { orphans: 3; widows: 3; }
-.js .gitgraph path { stroke-dashoffset: 0 !important; }
-/* Figures are hidden in print, so the note about them goes too */
-.section--projects .section__sub { display: none; }
-.section--projects .section__head { margin-bottom: 4mm; }
-.project__text h4 { margin-top: 4mm; }
-.project__text p { font-size: 9.4pt; line-height: 1.45; }
-.list li { font-size: 9.2pt; }
-.list li { padding-top: .7mm; padding-bottom: .7mm; }
-.list li::before { top: 2.9mm; }
-.project__head { margin-bottom: 4mm; }
-.project__text p { font-size: 9pt; line-height: 1.42; }
-.list li { font-size: 8.9pt; }
-.project__body { grid-template-columns: 1fr 46mm; gap: 7mm; }
-.meta__link { color: #111; border: 0; }
-.meta__link span { display: none; }
+/* Projets : un par page */
+.project { padding: 0; border: 0 !important; }
+.project + .project { break-before: page; }
+#projets > .wrap { display: none; } /* titre de section superflu en tête de page */
+.project__head { display: block; }
+.project__title { font-size: 20pt; margin-top: 3mm; max-width: none; }
+.project__lede { font-size: 11pt; margin-top: 2mm; max-width: none; }
+.project__body { grid-template-columns: 42mm 1fr; gap: 7mm; margin-top: 7mm; }
+.spec dl { position: static; gap: 3.5mm; padding: 0; }
+.spec dd { font-size: 9pt; }
+.tags li { font-size: 7.5pt; padding: 2px 6px; }
+.prose { max-width: none; }
+.prose h4 { margin: 5mm 0 2mm; font-size: 7.5pt; }
+.prose ul { gap: 1.5mm; }
+.stats { margin-top: 4mm; }
+.stats > div { padding: 3mm 4mm; }
+.stats__v { font-size: 15pt; }
+.stats__k { font-size: 8pt; }
+
+/* Figures */
+.panel { margin-top: 6mm; padding: 5mm; box-shadow: none; break-inside: avoid; }
+.panel::before { display: none; }
+.panel figcaption { margin-top: 4mm; padding-top: 2mm; font-size: 7.5pt; }
+.viz { height: 22mm; padding: 2mm; }
+.flow__t { font-size: 8.5pt; margin-top: 2mm; }
+.flow__step:not(:last-child)::after { top: 10mm; }
+.flow--5 { grid-template-columns: repeat(5, 1fr) !important; }
+.panel--split { grid-template-columns: 1fr 1.25fr !important; }
+.pipe { grid-template-columns: 22mm repeat(4, 1fr) !important; gap: 6mm; }
+.pipe__trigger { grid-column: auto !important; flex-direction: column !important; }
+.pipe > *:not(:last-child)::after, .pipe > *:not(:last-child)::before { display: block !important; }
+.pipe > *:not(:last-child)::after { right: -4.6mm; }
+.pipe > *:not(:last-child)::before { right: -6mm; width: 6mm; }
+.pipe__stage { padding: 3mm; }
+.chips li { font-size: 7pt; }
+.steps { grid-template-columns: repeat(4, 1fr) !important; }
+.steps li { padding: 3mm; }
+
+/* Profil, compétences, parcours */
+.about { grid-template-columns: 45mm 1fr; gap: 8mm; }
+.prose--lg { font-size: 11pt; }
+.facts { grid-template-columns: 1fr !important; gap: 4mm; }
+.facts dd { font-size: 9.5pt; }
+.skills { grid-template-columns: 1fr 1fr !important; }
+.skillset { padding: 5mm; break-inside: avoid; }
+.skillset h3 { font-size: 11pt; margin-bottom: 3mm; }
+.skillset li { padding: 1.5mm 0; font-size: 9pt; flex-direction: row !important; }
+.skillset li small { font-size: 7pt; }
+.timeline li { grid-template-columns: 32mm 1fr 18mm; padding: 4mm 0; break-inside: avoid; }
+.timeline h3 { font-size: 11pt; }
+.timeline li div > p:last-child { font-size: 9pt; }
+
+/* Contact */
+.contact__title { font-size: 24pt; margin-top: 4mm; }
+.contact__lead { font-size: 11pt; }
+.contact__mail { font-size: 16pt; margin-top: 8mm; }
+.contact__links { margin-top: 6mm; font-size: 10pt; }
+
+/* Liens externes : adresse imprimée en clair */
+a.ext::after { content: " — " attr(href); color: var(--ink-3); font: 8pt var(--mono); }
+.link { background: none; }
+
+/* Une page A4 fait ~680 px de large : on neutralise les règles mobiles du site. */
+.project__head, .section__head { grid-template-columns: 1fr !important; }
+.project__body { grid-template-columns: 40mm 1fr !important; }
+.spec dl { grid-template-columns: 1fr !important; }
+.about { grid-template-columns: 45mm 1fr !important; }
+.about__text { grid-column: 2 !important; grid-row: 1 !important; }
+.facts { grid-column: 1 !important; grid-row: 1 !important; }
+.timeline li { grid-template-columns: 32mm 1fr 18mm !important; gap: 5mm; }
+.timeline__link { text-align: right !important; margin: 0 !important; }
+.index__d { display: block; }
+
+/* Figure tennis plus compacte pour tenir sur une page */
+.wf__grid span, .wf__grid i { height: 11px; }
+.wf__grid .h { height: 10px; }
+.chart { max-height: 50mm; }
+.panel__label { margin-bottom: 3mm; }
+.prose li { line-height: 1.45; }
+
+/* Le projet tennis est le plus dense : texte légèrement resserré */
+#p-tennis .prose { font-size: 9.4pt; }
+#p-tennis .prose h4 { margin-top: 4mm; }
+#p-tennis .panel { padding: 4mm 5mm; }
+#p-tennis .chart { max-height: 44mm; }
+#p-tennis .prose, #p-tennis .prose li { line-height: 1.4; }
+#p-tennis .prose ul { gap: 1mm; }
+#p-tennis .stats { margin-top: 3mm; }
+#p-tennis .project__body { margin-top: 5mm; }

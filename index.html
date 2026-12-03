@@ -3,544 +3,511 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yanis Verdier — Ingénieur IA & Software</title>
-  <meta name="description" content="Portfolio de Yanis Verdier, élève ingénieur à l'ENSICAEN (ISIA) spécialisé en intelligence artificielle, computer vision et développement logiciel.">
-  <meta name="theme-color" content="#09090b">
+  <title>Yanis Verdier — Ingénieur IA & logiciel</title>
+  <meta name="description" content="Portfolio de Yanis Verdier, élève ingénieur à l'ENSICAEN (Image, Son et Intelligence Artificielle) : intelligence artificielle, vision par ordinateur, machine learning et développement logiciel.">
+  <meta name="author" content="Yanis Verdier">
+  <meta name="theme-color" content="#fbfbfa">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yanis Verdier — Ingénieur IA & Software">
-  <meta property="og:description" content="Faire de l'IA un outil d'accompagnement, pas de remplacement.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2309090b'/%3E%3Crect x='9' y='9' width='6' height='6' fill='%23ededef'/%3E%3Crect x='17' y='9' width='6' height='6' fill='%23ededef' opacity='.35'/%3E%3Crect x='9' y='17' width='6' height='6' fill='%23ededef' opacity='.35'/%3E%3Crect x='17' y='17' width='6' height='6' fill='%23ededef' opacity='.7'/%3E%3C/svg%3E">
+  <meta property="og:title" content="Yanis Verdier — Ingénieur IA & logiciel">
+  <meta property="og:description" content="Intelligence artificielle, vision par ordinateur et développement logiciel. Projets, parcours et contact.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='28' fill='%23f4f5f6' letter-spacing='-1'%3EYV%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yanis Verdier",
+    "jobTitle": "Élève ingénieur en intelligence artificielle et développement logiciel",
+    "alumniOf": "ENSICAEN",
+    "email": "mailto:yverdier.pro@gmail.com",
+    "sameAs": ["https://www.linkedin.com/in/yanis-verdier", "https://github.com/Utaa76"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a class="nav__brand" href="#top" aria-label="Retour en haut">
-        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>Yanis Verdier</span>
-      </a>
-      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><span></span><span></span></button>
-      <nav class="nav__links" id="nav-links" aria-label="Navigation principale">
-        <a href="#about">À propos</a>
-        <a href="#projects">Projets</a>
-        <a href="#skills">Compétences</a>
-        <a href="#experience">Expériences</a>
-        <a href="#contact">Contact</a>
-        <a class="btn btn--sm" href="assets/CV-Yanis-Verdier.pdf" target="_blank" rel="noopener">CV</a>
+    <div class="wrap nav__inner">
+      <a class="nav__mark" href="#top" aria-label="Yanis Verdier, retour en haut">YV</a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
+      <a class="btn btn--sm" href="assets/CV-Yanis-Verdier.pdf" download>CV</a>
     </div>
   </header>
 
   <main id="main">
+
     <!-- ============ HERO ============ -->
-    <section class="hero" id="top">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="wrap hero__inner">
-        <p class="kicker reveal">Élève ingénieur · ENSICAEN — Image, Son &amp; Intelligence Artificielle</p>
-        <h1 class="hero__name reveal">Yanis Verdier</h1>
-        <p class="hero__tagline reveal">Faire de l'IA un outil d'accompagnement,<br>pas de remplacement.</p>
-        <p class="hero__status reveal"><span class="dot"></span><span>Recherche un stage de 6 mois à partir de fin février / début mars 2027</span></p>
-        <p class="hero__lede reveal">Spécialisé en intelligence artificielle — deep learning, computer vision, data science — avec un goût affirmé pour le développement logiciel et la conception de produits.</p>
-        <div class="hero__cta reveal">
-          <a class="btn btn--primary" href="#projects">Voir les projets <span aria-hidden="true">→</span></a>
-          <a class="btn" href="assets/CV-Yanis-Verdier.pdf" target="_blank" rel="noopener">Télécharger le CV</a>
-          <button class="btn btn--ghost" type="button" data-print>Version PDF</button>
-        </div>
-      </div>
-      <div class="wrap hero__index reveal" aria-hidden="true">
-        <span>01 — IA médicale · ABMIL</span>
-        <span>02 — Application VR · Unity</span>
-        <span>03 — Annuaire virtuel · Web</span>
-        <span>04 — Prédiction tennis · LightGBM</span>
-        <span>05 — OpenMontage · IA générative</span>
-      </div>
-    </section>
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <p class="status mono" data-reveal><span class="status__dot" aria-hidden="true"></span>Recherche un stage de fin d'études de 6 mois · à partir de fin février / début mars 2027</p>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow">À propos</p>
-          <h2 id="about-title">Entre l'IA et l'ingénierie logicielle.</h2>
-        </header>
-        <div class="about">
-          <div class="about__text reveal">
-            <p class="lead">Je termine mon cursus d'ingénieur à l'ENSICAEN, dans la spécialité ISIA — Image, Son et Intelligence Artificielle, après un DUT Informatique. Mon domaine de spécialisation est l'intelligence artificielle.</p>
-            <p>Ce qui m'intéresse, c'est le moment où un modèle quitte le notebook pour devenir un outil. Intégrer l'IA dans des applications et des workflows existants, pour augmenter les capacités humaines et faciliter la prise de décision, plutôt que d'en faire une fin en soi.</p>
-            <p>C'est pour cela que je cultive deux compétences en parallèle : le machine learning — de la préparation des données à l'interprétation des modèles — et le développement logiciel, de l'architecture jusqu'à l'interface. Une solution n'est utile que si quelqu'un peut s'en servir.</p>
-            <p>À terme, je vise en priorité des postes d'ingénieur IA, avec une évolution vers l'expertise technique et l'architecture de solutions. Je m'intéresse en particulier à ce que l'IA et l'exploitation des données peuvent apporter à des problématiques concrètes. Mes expériences professionnelles se résument à des stages : je souhaite démarrer ma carrière avec ce stage de fin d'études.</p>
+      <h1 class="hero__name" id="hero-title" data-reveal>Yanis Verdier</h1>
+
+      <div class="hero__grid">
+        <p class="hero__tagline" data-reveal>Concevoir des IA qui travaillent avec nous, <span style="white-space:nowrap">pas à notre place.</span></p>
+        <div class="hero__side" data-reveal>
+          <p class="hero__role">Élève ingénieur en dernière année à l'<strong>ENSICAEN</strong>, spécialité ISIA (Image, Son et Intelligence Artificielle). Je travaille sur l'intelligence artificielle et sur le logiciel qui l'entoure.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projets">Voir les projets <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="assets/CV-Yanis-Verdier.pdf" download>Télécharger le CV</a>
           </div>
-          <aside class="about__facts reveal" aria-label="En bref">
-            <dl>
-              <div><dt>Formation</dt><dd>ENSICAEN — Diplôme d'ingénieur, spécialité ISIA<br><span class="muted">2024 – 2027 · dernière année</span></dd></div>
-              <div><dt>Avant</dt><dd>DUT Informatique<br><span class="muted">2022 – 2024 · major de promotion en 1<sup>re</sup> année</span></dd></div>
-              <div><dt>Spécialisation</dt><dd>Intelligence artificielle</dd></div>
-              <div><dt>Centres d'intérêt</dt><dd>Deep learning · Computer vision · Data science · IA générative · Produit &amp; UX</dd></div>
-              <div><dt>Langues</dt><dd>Anglais — TOEIC 955<br><span class="muted">Espagnol — niveau scolaire</span></dd></div>
-              <div><dt>Disponibilité</dt><dd>Stage de 6 mois dès fin février / début mars 2027</dd></div>
-              <div><dt>Objectif</dt><dd>Ingénieur IA / logiciel — IA &amp; data appliquées, notamment à l'esport</dd></div>
-            </dl>
-          </aside>
+          <p class="print-only print-contact">yverdier.pro@gmail.com · linkedin.com/in/yanis-verdier · github.com/Utaa76</p>
         </div>
       </div>
+
+      <ol class="index" aria-label="Sélection de projets" data-reveal>
+        <li><a href="#p-cytologie" style="--p: var(--c-cyto)"><span class="index__n mono">01</span><span class="index__t">Analyse de lames de cytologie</span><span class="index__d mono">Deep learning · Vision</span><span class="index__y mono">2026</span></a></li>
+        <li><a href="#p-tennis" style="--p: var(--c-tennis)"><span class="index__n mono">02</span><span class="index__t">Prédiction de matchs ATP</span><span class="index__d mono">Machine learning · Données</span><span class="index__y mono">2025–26</span></a></li>
+        <li><a href="#p-vr" style="--p: var(--c-vr)"><span class="index__n mono">03</span><span class="index__t">Jeu de mots en réalité virtuelle</span><span class="index__d mono">Unity · VR</span><span class="index__y mono">2026</span></a></li>
+        <li><a href="#p-wavely" style="--p: var(--c-wavely)"><span class="index__n mono">04</span><span class="index__t">Wavely, vidéo par agents IA</span><span class="index__d mono">IA générative · Automatisation</span><span class="index__y mono">2026</span></a></li>
+        <li><a href="#p-annuaire" style="--p: var(--c-annuaire)"><span class="index__n mono">05</span><span class="index__t">Annuaire virtuel</span><span class="index__d mono">Web · Produit</span><span class="index__y mono">2024</span></a></li>
+      </ol>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section class="section section--projects" id="projects" aria-labelledby="projects-title">
+    <!-- ============ PROJETS ============ -->
+    <section class="section" id="projets" aria-labelledby="projets-title">
       <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow">Projects</p>
-          <h2 id="projects-title">Cinq projets, cinq terrains.</h2>
-          <p class="section__sub">Recherche médicale, réalité virtuelle, produit client, data science sportive, automatisation par IA. Les schémas ci-dessous illustrent les principes techniques ; ce ne sont ni des captures ni des données réelles.</p>
+        <header class="section__head" data-reveal>
+          <p class="section__label mono">01 — Projets</p>
+          <h2 class="section__title" id="projets-title">Cinq projets, du modèle au produit.</h2>
         </header>
       </div>
 
-      <!-- Project 01 -->
-      <article class="project" style="--accent:#ff7a66; --accent-rgb:255,122,102" aria-labelledby="p1-title">
-        <div class="wrap project__inner">
-          <header class="project__head reveal">
-            <span class="project__num">01</span>
-            <div>
-              <p class="project__tag">Projet ingénieur IA / Data · CHU de Caen × ENSICAEN · sept. – déc. 2026 · Projet collectif</p>
-              <h3 id="p1-title">IA médicale — analyse de lames de cytologie</h3>
-              <p class="project__lede">Classifier des lames entières et localiser les zones potentiellement malignes, à partir d'images médicales de très grande dimension.</p>
-            </div>
+      <!-- Projet 1 : cytologie -->
+      <article class="project" id="p-cytologie" style="--p: var(--c-cyto)" aria-labelledby="p1-title">
+        <div class="wrap">
+          <header class="project__head" data-reveal>
+            <p class="project__kicker mono"><span class="project__n">01</span>Projet d'équipe · CHU de Caen × ENSICAEN</p>
+            <h3 class="project__title" id="p1-title">Analyse de lames de cytologie par deep learning</h3>
+            <p class="project__lede">Classer des lames de cytologie et localiser les zones qui portent la prédiction, à partir d'images numérisées de très grande dimension.</p>
           </header>
 
-          <div class="project__body">
-            <div class="project__text reveal">
-              <h4>Contexte &amp; problème</h4>
-              <p>Une lame de cytologie numérisée (Whole Slide Image) pèse plusieurs gigapixels : impossible de la donner telle quelle à un réseau de neurones. De plus, l'étiquette disponible porte généralement sur la lame entière, pas sur chaque région. Il faut donc apprendre à partir de supervision faible, tout en rendant la décision lisible pour un praticien.</p>
-
-              <h4>Approche</h4>
-              <p>Le cadre retenu est le <em>Multiple Instance Learning</em> : la lame est vue comme un « sac » de tuiles. Chaque tuile est encodée en vecteur par un modèle de fondation — ici CROWN — puis un réseau ABMIL (<em>Attention-Based MIL</em>) apprend à pondérer ces tuiles et à agréger leurs représentations pour produire une prédiction au niveau de la lame.</p>
-
-              <h4>Ma contribution</h4>
-              <p class="muted small">Projet mené en équipe. J'ai contribué aux travaux suivants :</p>
-              <ul class="list">
-                <li>Manipulation des données médicales au format DICOM.</li>
-                <li>Prétraitement des Whole Slide Images pour la sélection de zones d'intérêt, et découpage en tuiles (patches).</li>
-                <li>Exploitation des représentations vectorielles issues de CROWN, un modèle de fondation.</li>
-                <li>Travail sur l'architecture ABMIL avec PyTorch.</li>
-                <li>Classification et visualisation des zones contribuant à la prédiction via des cartes d'attention.</li>
-              </ul>
-
-              <h4>Ce qui est intéressant techniquement</h4>
-              <p>Les poids d'attention de l'ABMIL servent deux objectifs à la fois : ils permettent l'agrégation, et ils donnent une carte de chaleur directement projetable sur la lame. Le même mécanisme produit la prédiction et son explication, un point essentiel pour un usage médical.</p>
-
-              <p class="note">Aucune donnée médicale, image de patient ou information confidentielle du CHU n'est présentée ici.</p>
+          <figure class="panel" data-reveal>
+            <div class="flow flow--5" aria-hidden="true">
+              <div class="flow__step">
+                <div class="viz viz--wsi"><span></span></div>
+                <p class="flow__t">Lame entière</p>
+                <p class="flow__s mono">WSI · DICOM</p>
+              </div>
+              <div class="flow__step">
+                <div class="viz viz--tiles" data-tiles="6x6" data-mode="mask"></div>
+                <p class="flow__t">Découpage en tuiles</p>
+                <p class="flow__s mono">patches retenus</p>
+              </div>
+              <div class="flow__step">
+                <div class="viz viz--vec" data-vec="7"></div>
+                <p class="flow__t">Embeddings</p>
+                <p class="flow__s mono">modèle de fondation CROWN</p>
+              </div>
+              <div class="flow__step">
+                <div class="viz viz--attn" data-attn="6"></div>
+                <p class="flow__t">Attention par tuile</p>
+                <p class="flow__s mono">ABMIL · PyTorch</p>
+              </div>
+              <div class="flow__step">
+                <div class="viz viz--tiles" data-tiles="6x6" data-mode="heat"></div>
+                <p class="flow__t">Prédiction + carte</p>
+                <p class="flow__s mono">classe de la lame</p>
+              </div>
             </div>
+            <figcaption>Schéma de la chaîne de traitement. Illustration seulement : aucune image ni donnée du CHU n'est publiée ici.</figcaption>
+          </figure>
 
-            <aside class="project__side reveal">
-              <figure class="fig">
-                <div class="fig__canvas fig--abmil">
-                  <div class="abmil">
-                    <div class="abmil__slide"><div class="attn-grid" data-attn aria-hidden="true"></div><span>WSI → tuiles</span></div>
-                    <div class="abmil__arrow" aria-hidden="true"></div>
-                    <div class="abmil__stack" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                    <div class="abmil__arrow" aria-hidden="true"></div>
-                    <div class="abmil__node">Attention<br>pooling</div>
-                    <div class="abmil__arrow" aria-hidden="true"></div>
-                    <div class="abmil__node abmil__node--out">Prédiction<br>lame</div>
-                  </div>
-                  <ol class="abmil__legend">
-                    <li><b>1</b> Découpage en tuiles</li>
-                    <li><b>2</b> Embeddings CROWN</li>
-                    <li><b>3</b> Pondération ABMIL</li>
-                    <li><b>4</b> Classification + carte d'attention</li>
-                  </ol>
-                </div>
-                <figcaption>Schéma de principe — la grille représente une carte d'attention fictive, pas une donnée réelle.</figcaption>
-              </figure>
-              <dl class="meta">
-                <div><dt>Cadre</dt><dd>CHU de Caen × ENSICAEN</dd></div>
+          <div class="project__body">
+            <aside class="spec" data-reveal>
+              <dl>
+                <div><dt>Cadre</dt><dd>Projet académique avec le CHU de Caen</dd></div>
                 <div><dt>Période</dt><dd>Sept. – déc. 2026</dd></div>
                 <div><dt>Équipe</dt><dd>Projet collectif</dd></div>
-                <div><dt>Stack</dt><dd><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">DICOM</span><span class="chip">Computer Vision</span><span class="chip">Deep Learning</span></dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>PyTorch</li><li>DICOM</li><li>Computer Vision</li></ul></dd></div>
               </dl>
             </aside>
+            <div class="prose" data-reveal>
+              <h4>Contexte</h4>
+              <p>Une lame numérisée (<em>Whole Slide Image</em>) est trop grande pour être donnée telle quelle à un réseau de neurones, et l'information disponible porte sur la lame, pas sur chaque zone. C'est un cadre faiblement supervisé, traité ici par apprentissage multi-instances.</p>
+              <h4>Mes contributions</h4>
+              <ul>
+                <li>Lecture et manipulation des lames au format DICOM.</li>
+                <li>Prétraitement des images de grande dimension pour la sélection de zones d'intérêt, et découpage en tuiles.</li>
+                <li>Utilisation de représentations vectorielles issues de CROWN, un modèle de fondation.</li>
+                <li>Travail sur une architecture <em>Attention-Based Multiple Instance Learning</em> (ABMIL) avec PyTorch.</li>
+                <li>Visualisation des zones qui contribuent à la prédiction grâce aux cartes d'attention.</li>
+              </ul>
+              <h4>Ce qui est intéressant</h4>
+              <p>Dans un ABMIL, chaque tuile reçoit un poids d'attention appris, et la lame est représentée par la somme pondérée des embeddings de ses tuiles. Ces mêmes poids donnent la carte d'attention : on voit où le modèle a regardé pour décider, ce qui compte beaucoup dans un contexte médical.</p>
+            </div>
           </div>
         </div>
       </article>
 
-      <!-- Project 02 -->
-      <article class="project" style="--accent:#a594ff; --accent-rgb:165,148,255" aria-labelledby="p2-title">
-        <div class="wrap project__inner">
-          <header class="project__head reveal">
-            <span class="project__num">02</span>
-            <div>
-              <p class="project__tag">Stage · avril – juillet 2026 · Ulster University, Derry</p>
-              <h3 id="p2-title">Application éducative en réalité virtuelle</h3>
-              <p class="project__lede">Un jeu de mots éducatif en VR, développé de bout en bout sous Unity et préparé pour une publication sur Meta Quest.</p>
-            </div>
+      <!-- Projet 2 : tennis -->
+      <article class="project" id="p-tennis" style="--p: var(--c-tennis)" aria-labelledby="p2-title">
+        <div class="wrap">
+          <header class="project__head" data-reveal>
+            <p class="project__kicker mono"><span class="project__n">02</span>Projet personnel · 2025 – 2026</p>
+            <h3 class="project__title" id="p2-title">Prédiction de matchs de tennis ATP</h3>
+            <p class="project__lede">Estimer la probabilité de victoire de chaque joueur, valider le modèle sur des saisons qu'il n'a jamais vues, puis le confronter aux cotes du marché.</p>
           </header>
 
-          <div class="project__body">
-            <div class="project__text reveal">
-              <h4>Contexte &amp; problème</h4>
-              <p>Stage réalisé au sein d'un environnement de recherche sur les systèmes intelligents. L'objectif : concevoir une application éducative sous forme de jeu de mots en réalité virtuelle, assez aboutie pour être distribuée sur un casque grand public.</p>
-
-              <h4>Ma contribution</h4>
-              <ul class="list">
-                <li>Développement de l'application avec Unity et C#, en s'appuyant sur des patrons de conception (design patterns).</li>
-                <li>Conception et implémentation des mécaniques de jeu.</li>
-                <li>Développement de fonctionnalités propres à la réalité virtuelle.</li>
-                <li>Travail sur l'intégration et l'expérience utilisateur.</li>
-                <li>Intégration de classements (leaderboards).</li>
-                <li>Préparation du projet pour une publication sur Meta Quest.</li>
+          <figure class="panel panel--split" data-reveal>
+            <div class="wf">
+              <p class="panel__label mono">Validation walk-forward</p>
+              <div class="wf__grid" data-walkforward aria-hidden="true"></div>
+              <ul class="legend mono" aria-hidden="true">
+                <li><i class="k k--train"></i>Entraînement</li>
+                <li><i class="k k--calib"></i>Calibration</li>
+                <li><i class="k k--test"></i>Test</li>
               </ul>
-
-              <h4>Ce qui est intéressant techniquement</h4>
-              <p>La VR impose ses propres règles d'interaction : pas de souris, pas d'écran plat, et une expérience qui doit rester confortable. Il faut penser chaque interface dans l'espace. La préparation d'une publication sur store ajoute une exigence de finition produit, au-delà du prototype.</p>
-              <p>Côté méthode, le développement était organisé avec Git, en branches de fonctionnalités et de correction, pour garder une base stable tout en itérant.</p>
             </div>
+            <div class="auc">
+              <p class="panel__label mono">AUC hors échantillon</p>
+              <svg class="chart" viewBox="0 0 580 230" role="img" aria-labelledby="auc-title">
+                <title id="auc-title">AUC hors échantillon par année de test, de 2018 à 2024 : environ 0,72, 0,72, 0,75, 0,74, 0,75, 0,74, 0,75.</title>
+                <g class="chart__grid">
+                  <line x1="44" x2="568" y1="20" y2="20"/><line x1="44" x2="568" y1="76.7" y2="76.7"/>
+                  <line x1="44" x2="568" y1="133.3" y2="133.3"/><line x1="44" x2="568" y1="190" y2="190"/>
+                </g>
+                <g class="chart__axis mono">
+                  <text x="36" y="24">0,80</text><text x="36" y="80.7">0,75</text><text x="36" y="137.3">0,70</text><text x="36" y="194">0,65</text>
+                </g>
+                <g class="chart__x mono">
+                  <text x="70" y="216">2018</text><text x="150" y="216">2019</text><text x="230" y="216">2020</text><text x="310" y="216">2021</text><text x="390" y="216">2022</text><text x="470" y="216">2023</text><text x="550" y="216">2024</text>
+                </g>
+                <path class="chart__area" d="M70 110.7 L150 110.7 L230 76.7 L310 88 L390 76.7 L470 88 L550 76.7 L550 190 L70 190 Z"/>
+                <path class="chart__line" d="M70 110.7 L150 110.7 L230 76.7 L310 88 L390 76.7 L470 88 L550 76.7"/>
+                <g class="chart__pts">
+                  <circle cx="70" cy="110.7" r="4"/><circle cx="150" cy="110.7" r="4"/><circle cx="230" cy="76.7" r="4"/><circle cx="310" cy="88" r="4"/><circle cx="390" cy="76.7" r="4"/><circle cx="470" cy="88" r="4"/><circle cx="550" cy="76.7" r="4"/>
+                </g>
+              </svg>
+            </div>
+            <figcaption>À gauche, le découpage des données pour chaque année de test. À droite, l'AUC obtenue sur l'année de test (valeurs arrondies, documentées dans le dépôt).</figcaption>
+          </figure>
 
-            <aside class="project__side reveal">
-              <figure class="fig">
-                <div class="fig__canvas">
-                  <svg class="gitgraph" viewBox="0 0 400 230" role="img" aria-labelledby="git-t">
-                    <title id="git-t">Schéma du workflow Git : branche principale, branches de fonctionnalités et de correction, puis build Meta Quest</title>
-                    <g class="gg-lines">
-                      <path d="M20 115 H380" class="gg-main" pathLength="1"/>
-                      <path d="M70 115 C90 115 90 50 110 50 H190 C210 50 210 115 230 115" class="gg-feat" pathLength="1"/>
-                      <path d="M150 115 C165 115 165 180 180 180 H250 C265 180 265 115 280 115" class="gg-fix"/>
-                      <path d="M250 115 C270 115 270 50 290 50 H320 C335 50 335 115 350 115" class="gg-feat" pathLength="1"/>
-                    </g>
-                    <g class="gg-dots">
-                      <circle cx="20" cy="115" r="5"/><circle cx="70" cy="115" r="5"/><circle cx="150" cy="115" r="5"/>
-                      <circle cx="230" cy="115" r="5"/><circle cx="280" cy="115" r="5"/>
-                      <circle cx="140" cy="50" r="4" class="f"/><circle cx="175" cy="50" r="4" class="f"/>
-                      <circle cx="215" cy="180" r="4" class="x"/><circle cx="305" cy="50" r="4" class="f"/>
-                      <circle cx="380" cy="115" r="7" class="r"/>
-                    </g>
-                    <g class="gg-labels">
-                      <text x="20" y="140">main</text>
-                      <text x="110" y="35">feature/*</text>
-                      <text x="180" y="205">fix/*</text>
-                      <text x="380" y="145" text-anchor="end">build Quest</text>
-                    </g>
-                  </svg>
-                </div>
-                <figcaption>Workflow Git du projet (schéma) — branches de fonctionnalités et de correction.</figcaption>
-              </figure>
-              <!-- Ajouter ici des captures réelles du jeu : <img src="assets/vr-1.jpg" alt="…"> -->
-              <dl class="meta">
-                <div><dt>Cadre</dt><dd>Stage, 16 semaines</dd></div>
+          <div class="project__body">
+            <aside class="spec" data-reveal>
+              <dl>
+                <div><dt>Cadre</dt><dd>Projet personnel, réalisé seul</dd></div>
+                <div><dt>Données</dt><dd>Historique ATP depuis 2015</dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>FastAPI</li><li>JavaScript</li></ul></dd></div>
+                <div><dt>Code</dt><dd><a class="link ext" href="https://github.com/Utaa76/tennis">github.com/Utaa76/tennis</a></dd></div>
+              </dl>
+            </aside>
+            <div class="prose" data-reveal>
+              <h4>Contexte</h4>
+              <p>Un modèle sportif peut facilement se tromper lui-même : il suffit qu'une statistique utilise un résultat futur pour que les scores deviennent flatteurs. Tout le projet est construit pour éviter cette fuite d'information.</p>
+              <h4>Ce que j'ai fait</h4>
+              <ul>
+                <li>Reconstruction du jeu de données match par match : les statistiques d'un joueur ne sont mises à jour qu'après chaque résultat.</li>
+                <li>19 variables exprimées en différence entre les deux joueurs : Elo global et par surface (facteur K selon le niveau du tournoi), forme récente, confrontations directes, fatigue, classement, rapport des cotes.</li>
+                <li>Classifieur LightGBM régularisé, probabilités calibrées par la méthode de Platt. Approches comparées en exploration : XGBoost, SGD.</li>
+                <li>Validation walk-forward de 2018 à 2024, évaluée par AUC, Brier score, log loss et courbes de calibration, avec intervalles de confiance par bootstrap.</li>
+                <li>API FastAPI et interface web pour prédire un match ou l'ensemble des matchs d'une journée.</li>
+              </ul>
+              <div class="stats">
+                <div><p class="stats__v">0,72 – 0,75</p><p class="stats__k">AUC hors échantillon selon l'année</p></div>
+                <div><p class="stats__v">−5,3 %</p><p class="stats__k">rendement simulé face aux cotes, IC 95 % [−10,6 % ; −0,2 %]</p></div>
+              </div>
+              <h4>Ce qui est intéressant</h4>
+              <p>Le modèle classe bien les matchs mais il ne bat pas le marché, et le rapport des cotes reste sa variable la plus importante. J'ai gardé ce résultat négatif tel quel : savoir mesurer honnêtement les limites d'un modèle fait partie du travail. Modéliser la performance de joueurs à partir de données de matchs est aussi le type de problème que je souhaite aborder dans l'esport.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projet 3 : VR -->
+      <article class="project" id="p-vr" style="--p: var(--c-vr)" aria-labelledby="p3-title">
+        <div class="wrap">
+          <header class="project__head" data-reveal>
+            <p class="project__kicker mono"><span class="project__n">03</span>Stage de 16 semaines · Ulster University, Derry</p>
+            <h3 class="project__title" id="p3-title">Jeu de mots éducatif en réalité virtuelle</h3>
+            <p class="project__lede">Développer une application éducative en VR, des mécaniques de jeu jusqu'à la préparation de sa publication sur Meta Quest.</p>
+          </header>
+
+          <figure class="panel" data-reveal>
+            <p class="panel__label mono">Organisation du développement</p>
+            <svg class="git" viewBox="0 0 900 190" role="img" aria-labelledby="git-title">
+              <title id="git-title">Schéma : une branche principale, des branches de fonctionnalités et de correction fusionnées au fil du stage, jusqu'à un build Meta Quest.</title>
+              <path class="git__main" d="M20 60 H790"/>
+              <path class="git__br" d="M80 60 C110 60 110 115 140 115 H260 C290 115 290 60 320 60"/>
+              <path class="git__fix" d="M340 60 C365 60 365 160 390 160 H420 C445 160 445 60 470 60"/>
+              <path class="git__br" d="M490 60 C520 60 520 115 550 115 H650 C680 115 680 60 710 60"/>
+              <path class="git__fix" d="M720 60 C735 60 735 160 750 160 C765 160 765 60 780 60"/>
+              <g class="git__dots">
+                <circle cx="20" cy="60" r="5"/><circle cx="80" cy="60" r="5"/><circle cx="320" cy="60" r="6"/><circle cx="340" cy="60" r="5"/><circle cx="490" cy="60" r="5"/><circle cx="720" cy="60" r="5"/><circle cx="780" cy="60" r="6"/><circle cx="470" cy="60" r="6"/><circle cx="710" cy="60" r="6"/>
+                <circle class="b" cx="170" cy="115" r="4"/><circle class="b" cx="230" cy="115" r="4"/><circle class="b" cx="580" cy="115" r="4"/><circle class="b" cx="620" cy="115" r="4"/>
+                <circle class="f" cx="405" cy="160" r="4"/><circle class="f" cx="750" cy="160" r="4"/>
+              </g>
+              <g class="git__labels mono">
+                <text x="20" y="38">main</text>
+                <text x="150" y="100">feature/…</text>
+                <text x="372" y="184">fix/…</text>
+                <text x="560" y="100">feature/…</text>
+              </g>
+              <g class="git__tag">
+                <rect x="790" y="44" width="104" height="32" rx="7"/>
+                <text class="mono" x="842" y="64.5" text-anchor="middle">Meta Quest</text>
+              </g>
+            </svg>
+            <figcaption>Schéma du flux Git utilisé : branches de fonctionnalités et de correction, intégrées à la branche principale. Les noms de branches sont indicatifs.</figcaption>
+          </figure>
+
+          <div class="project__body">
+            <aside class="spec" data-reveal>
+              <dl>
+                <div><dt>Cadre</dt><dd>Stage, environnement de recherche sur les systèmes intelligents</dd></div>
                 <div><dt>Période</dt><dd>Avril – juillet 2026</dd></div>
                 <div><dt>Lieu</dt><dd>Derry, Irlande du Nord</dd></div>
-                <div><dt>Stack</dt><dd><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">VR</span><span class="chip">Meta Quest</span><span class="chip">Design patterns</span><span class="chip">Git</span></dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>Unity</li><li>C#</li><li>Git</li><li>VR</li><li>Meta Quest</li></ul></dd></div>
               </dl>
             </aside>
+            <div class="prose" data-reveal>
+              <h4>Contexte</h4>
+              <p>Le stage s'est déroulé à l'Ulster University, dans un environnement de recherche sur les systèmes intelligents. L'objectif était de produire un jeu de mots jouable en réalité virtuelle, pensé comme un outil d'apprentissage.</p>
+              <h4>Ce que j'ai fait</h4>
+              <ul>
+                <li>Développement de l'application avec Unity et C#, en m'appuyant sur des design patterns.</li>
+                <li>Conception et implémentation des mécaniques de jeu.</li>
+                <li>Fonctionnalités adaptées à la réalité virtuelle, travail sur l'intégration et l'expérience utilisateur.</li>
+                <li>Intégration de classements (<em>leaderboards</em>).</li>
+                <li>Gestion du code avec Git, par branches de fonctionnalités et de correction.</li>
+                <li>Préparation du projet pour une publication sur Meta Quest.</li>
+              </ul>
+              <h4>Ce qui est intéressant</h4>
+              <p>En VR, l'interface se conçoit dans l'espace, sans écran ni souris. Il faut que les mécaniques restent lisibles dans ce contexte, et la préparation d'une publication sur un casque grand public demande une finition de produit, au-delà du prototype.</p>
+            </div>
           </div>
         </div>
       </article>
 
-      <!-- Project 03 -->
-      <article class="project" style="--accent:#3fd8b4; --accent-rgb:63,216,180" aria-labelledby="p3-title">
-        <div class="wrap project__inner">
-          <header class="project__head reveal">
-            <span class="project__num">03</span>
-            <div>
-              <p class="project__tag">Stage · avril – juin 2024 · Transdev Le Havre</p>
-              <h3 id="p3-title">Annuaire virtuel sur mesure</h3>
-              <p class="project__lede">Transformer le besoin d'un client en une interface d'annuaire claire et utilisable, de la conception à la démonstration.</p>
-            </div>
+      <!-- Projet 4 : Wavely -->
+      <article class="project" id="p-wavely" style="--p: var(--c-wavely)" aria-labelledby="p4-title">
+        <div class="wrap">
+          <header class="project__head" data-reveal>
+            <p class="project__kicker mono"><span class="project__n">04</span>Projet personnel expérimental · 2026</p>
+            <h3 class="project__title" id="p4-title">Wavely, production de vidéos courtes par agents IA</h3>
+            <p class="project__lede">Un pipeline qui produit des vidéos verticales, de l'idée à la publication, en orchestrant plusieurs agents et outils d'IA générative.</p>
           </header>
 
-          <div class="project__body">
-            <div class="project__text reveal">
-              <h4>Contexte &amp; problème</h4>
-              <p>L'entreprise utilisait un annuaire virtuel rudimentaire, qui n'était plus à jour. L'objectif : développer un annuaire plus moderne, mis à jour automatiquement par synchronisation avec les autres outils de l'entreprise. Le défi n'était pas seulement technique : il fallait comprendre un besoin fonctionnel, le traduire en interface, et livrer une solution que les utilisateurs finaux puissent prendre en main sans effort.</p>
-
-              <h4>Ma contribution</h4>
-              <ul class="list">
-                <li>Analyse et compréhension du besoin client.</li>
-                <li>Conception de l'interface.</li>
-                <li>Développement de la solution.</li>
-                <li>Travail sur l'ergonomie et l'expérience utilisateur.</li>
-                <li>Présentation et démonstration de la solution au client.</li>
-                <li>Travail en environnement semi-agile, avec réunions Scrum quotidiennes.</li>
-              </ul>
-
-              <h4>Ce que ce projet montre</h4>
-              <p>Un cycle complet, porté en autonomie : écouter, concevoir, construire, puis défendre la solution devant le client. C'est sur ce projet que s'est affirmé mon intérêt pour la conception de produits, où la qualité d'un logiciel se mesure aussi à la façon dont il est utilisé.</p>
+          <figure class="panel" data-reveal>
+            <div class="pipe" aria-hidden="true">
+              <div class="pipe__trigger mono">timer systemd<br><span>toutes les heures</span></div>
+              <div class="pipe__stage">
+                <p class="pipe__n mono">1</p><p class="pipe__t">Proposition</p>
+                <ul class="chips mono"><li>topic-scout</li><li>stats</li></ul>
+              </div>
+              <div class="pipe__stage">
+                <p class="pipe__n mono">2</p><p class="pipe__t">Script</p>
+                <ul class="chips mono"><li>copywriter</li><li>hook-reviewer</li><li>Piper TTS</li></ul>
+              </div>
+              <div class="pipe__stage">
+                <p class="pipe__n mono">3</p><p class="pipe__t">Composition</p>
+                <ul class="chips mono"><li>video_compose</li><li>frame-checker</li></ul>
+              </div>
+              <div class="pipe__stage">
+                <p class="pipe__n mono">4</p><p class="pipe__t">Publication</p>
+                <ul class="chips mono"><li>uploader</li></ul>
+              </div>
             </div>
+            <figcaption>Les quatre étapes du pipeline. Chaque losange marque un point de contrôle : l'étape suivante ne démarre que si l'artefact produit est valide.</figcaption>
+          </figure>
 
-            <aside class="project__side reveal">
-              <figure class="fig">
-                <div class="fig__canvas">
-                  <ol class="flow">
-                    <li><span>01</span><b>Besoin client</b><small>Recueil &amp; reformulation</small></li>
-                    <li><span>02</span><b>Conception</b><small>Interface &amp; parcours</small></li>
-                    <li><span>03</span><b>Développement</b><small>Implémentation</small></li>
-                    <li><span>04</span><b>Ergonomie</b><small>Itérations UX</small></li>
-                    <li><span>05</span><b>Démonstration</b><small>Présentation au client</small></li>
-                  </ol>
-                </div>
-                <figcaption>Déroulé de la mission, du besoin à la livraison.</figcaption>
-              </figure>
-              <dl class="meta">
-                <div><dt>Cadre</dt><dd>Stage, Transdev Le Havre</dd></div>
+          <div class="project__body">
+            <aside class="spec" data-reveal>
+              <dl>
+                <div><dt>Cadre</dt><dd>Projet personnel, réalisé seul</dd></div>
+                <div><dt>Base</dt><dd>OpenMontage, système open source de production vidéo par agents</dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>Claude Code</li><li>Bash</li><li>systemd</li><li>Piper TTS</li></ul></dd></div>
+              </dl>
+            </aside>
+            <div class="prose" data-reveal>
+              <h4>Contexte</h4>
+              <p>Je voulais voir jusqu'où on peut automatiser une chaîne de production vidéo sans perdre le contrôle de la qualité. Le projet s'appuie sur OpenMontage, un outil open source que je n'ai pas écrit. Ma partie est le pipeline Wavely construit par-dessus.</p>
+              <h4>Ce que j'ai fait</h4>
+              <ul>
+                <li>Un pipeline en quatre étapes (proposition, script, composition, publication), chacune suivie d'un point de contrôle.</li>
+                <li>Des sous-agents spécialisés : repérage de sujets, statistiques de la chaîne, rédaction, relecture de l'accroche, vérification des images, mise en ligne.</li>
+                <li>Des scripts Python pour la veille des tendances et la gestion des points de contrôle.</li>
+                <li>Une exécution autonome : un timer systemd vérifie toutes les heures s'il manque une vidéo au planning et lance une production si besoin.</li>
+                <li>Synthèse vocale locale avec Piper, musiques sous licence Pixabay avec crédits.</li>
+              </ul>
+              <h4>Ce qui est intéressant</h4>
+              <p>Chaque étape produit un artefact validé par un schéma avant de passer à la suivante. Le pipeline peut reprendre après une erreur, et il remet un humain dans la boucle dès qu'un outil payant entre en jeu.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projet 5 : annuaire -->
+      <article class="project" id="p-annuaire" style="--p: var(--c-annuaire)" aria-labelledby="p5-title">
+        <div class="wrap">
+          <header class="project__head" data-reveal>
+            <p class="project__kicker mono"><span class="project__n">05</span>Stage développeur logiciel · Transdev Le Havre</p>
+            <h3 class="project__title" id="p5-title">Annuaire virtuel</h3>
+            <p class="project__lede">Remplacer un annuaire vieillissant par un outil moderne, synchronisé automatiquement avec les autres outils de l'entreprise, du recueil du besoin à la démonstration.</p>
+          </header>
+
+          <figure class="panel" data-reveal>
+            <ol class="steps">
+              <li><span class="mono">01</span><p>Recueil du besoin</p><small>avec le client</small></li>
+              <li><span class="mono">02</span><p>Conception de l'interface</p><small>ergonomie, parcours</small></li>
+              <li><span class="mono">03</span><p>Développement</p><small>JavaScript · PHP</small></li>
+              <li><span class="mono">04</span><p>Démonstration</p><small>présentation au client</small></li>
+            </ol>
+            <p class="steps__loop mono">↺ points SCRUM quotidiens</p>
+            <figcaption>Le cycle du projet, du besoin à la démonstration.</figcaption>
+          </figure>
+
+          <div class="project__body">
+            <aside class="spec" data-reveal>
+              <dl>
+                <div><dt>Cadre</dt><dd>Stage en entreprise</dd></div>
                 <div><dt>Période</dt><dd>Avril – juin 2024</dd></div>
-                <div><dt>Rôle</dt><dd>Conception &amp; développement</dd></div>
-                <div><dt>Stack</dt><dd><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">UI / UX</span><span class="chip">Scrum</span></dd></div>
+                <div><dt>Méthode</dt><dd>Semi-agile, SCRUM quotidien</dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>JavaScript</li><li>PHP</li></ul></dd></div>
               </dl>
             </aside>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 04 -->
-      <article class="project" style="--accent:#c4e84d; --accent-rgb:196,232,77" aria-labelledby="p4-title">
-        <div class="wrap project__inner">
-          <header class="project__head reveal">
-            <span class="project__num">04</span>
-            <div>
-              <p class="project__tag">Projet personnel · 2025 – 2026</p>
-              <h3 id="p4-title">Prédire l'issue d'un match de tennis</h3>
-              <p class="project__lede">Un modèle de machine learning qui estime la probabilité de victoire de chaque joueur à partir de l'historique ATP, validé année par année sur des données jamais vues.</p>
-            </div>
-          </header>
-
-          <div class="project__body">
-            <div class="project__text reveal">
-              <h4>Contexte &amp; problème</h4>
-              <p>L'issue d'un match dépend de la forme du moment, de la surface, de la fatigue, des confrontations passées. Deux exigences structurent le projet. Chaque match doit être décrit uniquement avec ce qui était connu <em>avant</em> qu'il se joue, sans aucune fuite d'information. Et la qualité du modèle doit être mesurée face à une référence exigeante : les cotes du marché, qui condensent déjà une grande partie de l'information disponible.</p>
-
-              <h4>Ce que j'ai réalisé</h4>
-              <ul class="list">
-                <li>Feature engineering chronologique sur l'historique ATP : Elo global et par surface, avec un facteur K qui dépend du niveau du tournoi et du tour.</li>
-                <li>Variables de forme (taux de victoire global, par surface, sur les 5, 50 et 100 derniers matchs, par tournoi), de confrontations directes et de fatigue (jours de repos, sets joués au match précédent, matchs sur 7 jours).</li>
-                <li>Modèle LightGBM sur 19 variables, avec calibration des probabilités par la méthode de Platt.</li>
-                <li>Validation walk-forward de 2018 à 2024 : entraînement sur le passé, calibration sur l'année précédente, test sur l'année suivante.</li>
-                <li>Évaluation par AUC, Brier score, log loss, courbes de calibration et intervalles de confiance par bootstrap.</li>
-                <li>Comparaison avec d'autres approches (XGBoost, SGD).</li>
-                <li>API FastAPI et interface web pour obtenir une prédiction sur un match à venir, alimentée par une API de données tennis.</li>
+            <div class="prose" data-reveal>
+              <h4>Contexte</h4>
+              <p>L'entreprise utilisait un annuaire virtuel rudimentaire, qui n'était plus à jour. L'objectif était de développer un annuaire plus moderne, mis à jour automatiquement par synchronisation avec les autres outils de l'entreprise. Le travail se faisait en mode semi-agile, avec des réunions SCRUM chaque jour.</p>
+              <h4>Ce que j'ai fait</h4>
+              <ul>
+                <li>Recueil et compréhension du besoin avec le client.</li>
+                <li>Conception de l'interface, avec une attention particulière à l'ergonomie.</li>
+                <li>Développement de la solution en JavaScript et PHP.</li>
+                <li>Présentation et démonstration de la solution au client.</li>
               </ul>
-
-              <h4>Résultats</h4>
-              <p>Sur la période walk-forward, l'AUC hors échantillon se situe entre 0,72 et 0,75 environ selon les années. J'ai ensuite confronté les probabilités du modèle aux cotes des bookmakers par simulation : hors échantillon, la stratégie n'est pas rentable (rendement moyen de −5,3 %, IC 95 % [−10,6 % ; −0,2 %]). Le modèle prédit correctement, mais pas mieux que le marché, dont le rapport de cotes reste d'ailleurs la variable la plus importante.</p>
-
-              <h4>Ce qui est intéressant techniquement</h4>
-              <p>La difficulté tient moins au modèle qu'à la rigueur de l'évaluation. Un découpage aléatoire aurait fait fuiter le futur dans l'entraînement et produit des scores flatteurs ; la validation walk-forward reproduit les conditions d'usage réelles. Ce projet m'a appris à ne pas faire confiance à un bon chiffre tant qu'il n'a pas été confronté à une référence solide. Modéliser la performance de joueurs à partir de données de matchs est aussi le type de problème que je souhaite aborder dans l'esport.</p>
+              <h4>Ce qui est intéressant</h4>
+              <p>Le projet couvre tout le cycle, du besoin exprimé à la démonstration. C'est ce cycle complet qui m'intéresse dans la conception de produits : traduire une demande en interface, puis vérifier avec l'utilisateur qu'elle y répond.</p>
             </div>
-
-            <aside class="project__side reveal">
-              <figure class="fig">
-                <div class="fig__canvas">
-                  <div class="wf">
-                    <div class="wf__head"><span>Test</span><span>2015 → 2024</span><span>AUC</span></div>
-                    <ol class="wf__rows">
-                      <li><span>2018</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>0,72</b></li>
-                      <li><span>2019</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i><i></i></div><b>0,72</b></li>
-                      <li><span>2020</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i><i></i></div><b>0,75</b></li>
-                      <li><span>2021</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i><i></i></div><b>0,74</b></li>
-                      <li><span>2022</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i><i></i></div><b>0,75</b></li>
-                      <li><span>2023</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i><i></i></div><b>0,74</b></li>
-                      <li><span>2024</span><div class="wf__track"><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="tr"></i><i class="va"></i><i class="te"></i></div><b>0,75</b></li>
-                    </ol>
-                    <p class="wf__legend"><span><i class="tr"></i>Entraînement</span><span><i class="va"></i>Calibration</span><span><i class="te"></i>Test</span></p>
-                  </div>
-                </div>
-                <figcaption>Validation walk-forward. AUC hors échantillon par année de test, relevées sur les graphiques d'évaluation du projet (arrondies).</figcaption>
-              </figure>
-              <dl class="meta">
-                <div><dt>Cadre</dt><dd>Projet personnel</dd></div>
-                <div><dt>Période</dt><dd>2025 – 2026</dd></div>
-                <div><dt>Données</dt><dd>Historique ATP 2015 – 2026</dd></div>
-                <div><dt>Code</dt><dd><a class="meta__link" href="https://github.com/Utaa76/tennis" target="_blank" rel="noopener">github.com/Utaa76/tennis <span aria-hidden="true">↗</span></a></dd></div>
-                <div><dt>Stack</dt><dd><span class="chip">Python</span><span class="chip">LightGBM</span><span class="chip">scikit-learn</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">FastAPI</span><span class="chip">JavaScript</span><span class="chip">Matplotlib</span></dd></div>
-              </dl>
-            </aside>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 05 -->
-      <article class="project" style="--accent:#ffb84d; --accent-rgb:255,184,77" aria-labelledby="p5-title">
-        <div class="wrap project__inner">
-          <header class="project__head reveal">
-            <span class="project__num">05</span>
-            <div>
-              <p class="project__tag">Projet personnel · Expérimental</p>
-              <h3 id="p5-title">OpenMontage — automatiser la création vidéo par IA</h3>
-              <p class="project__lede">Un workflow qui orchestre plusieurs outils d'IA générative pour produire des vidéos courtes destinées aux plateformes sociales.</p>
-            </div>
-          </header>
-
-          <div class="project__body">
-            <div class="project__text reveal">
-              <h4>Contexte &amp; problème</h4>
-              <p>Produire une vidéo courte demande d'enchaîner des étapes hétérogènes : écrire, structurer, générer le son et l'image, assembler. Chaque outil d'IA générative excelle sur une étape, aucun ne couvre la chaîne. La question : peut-on les orchestrer dans un pipeline cohérent ?</p>
-
-              <h4>Axes de travail</h4>
-              <ul class="list">
-                <li>Automatisation de workflows.</li>
-                <li>Intégration de différents outils d'IA.</li>
-                <li>Génération et structuration de contenu.</li>
-                <li>Orchestration des étapes de production.</li>
-                <li>Expérimentation autour de la génération vidéo et audio.</li>
-              </ul>
-
-              <h4>Ce qui est intéressant techniquement</h4>
-              <p>Le cœur du projet n'est pas un modèle mais l'intégration : faire dialoguer des composants aux formats, latences et comportements différents, et structurer le contenu pour que chaque étape reçoive ce dont elle a besoin. C'est un terrain d'expérimentation direct sur l'IA intégrée à un processus de production réel.</p>
-              <p class="note">Projet personnel expérimental, toujours en exploration.</p>
-            </div>
-
-            <aside class="project__side reveal">
-              <figure class="fig">
-                <div class="fig__canvas">
-                  <div class="orch">
-                    <div class="orch__bus">Orchestration · Python</div>
-                    <ol class="orch__steps">
-                      <li>Brief</li>
-                      <li>Structuration du contenu</li>
-                      <li>Génération audio</li>
-                      <li>Génération visuelle</li>
-                      <li>Assemblage</li>
-                      <li class="out">Vidéo courte</li>
-                    </ol>
-                  </div>
-                </div>
-                <figcaption>Principe du pipeline — chaque étape s'appuie sur un outil d'IA dédié.</figcaption>
-              </figure>
-              <dl class="meta">
-                <div><dt>Cadre</dt><dd>Projet personnel</dd></div>
-                <div><dt>Statut</dt><dd>Expérimental</dd></div>
-                <div><dt>Stack</dt><dd><span class="chip">Python</span><span class="chip">IA générative</span><span class="chip">Automatisation</span></dd></div>
-              </dl>
-            </aside>
           </div>
         </div>
       </article>
     </section>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="section" id="skills" aria-labelledby="skills-title">
+    <!-- ============ PROFIL ============ -->
+    <section class="section" id="profil" aria-labelledby="profil-title">
       <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow">Skills</p>
-          <h2 id="skills-title">Ce que je sais faire, et où je l'ai fait.</h2>
-          <p class="section__sub">Pas de jauges. Les compétences mises en œuvre dans un projet présenté ici sont reliées à ce projet ; les autres sont pratiquées dans le cadre de ma formation et de projets personnels.</p>
+        <header class="section__head" data-reveal>
+          <p class="section__label mono">02 — Profil</p>
+          <h2 class="section__title" id="profil-title">Entre l'IA et le logiciel.</h2>
         </header>
-
-        <div class="skills reveal">
-          <div class="skills__col">
-            <h3>AI &amp; Data Science</h3>
-            <ul>
-              <li><b>Deep learning</b><span>Projet 01</span></li>
-              <li><b>Computer vision</b><span>Projet 01</span></li>
-              <li><b>PyTorch</b><span>Projet 01</span></li>
-              <li><b>Multiple Instance Learning</b><span>Projet 01</span></li>
-              <li><b>Données médicales DICOM</b><span>Projet 01</span></li>
-              <li><b>LightGBM · gradient boosting</b><span>Projet 04</span></li>
-              <li><b>scikit-learn</b><span>Projet 04</span></li>
-              <li><b>Validation &amp; calibration de modèles</b><span>Projet 04</span></li>
-              <li><b>Analyse de données · pandas</b><span>Projets 01 · 04</span></li>
-              <li><b>IA générative &amp; intégration</b><span>Projet 05</span></li>
-              <li class="sec"><b>Agents IA &amp; MCP</b></li>
-            </ul>
+        <div class="about">
+          <div class="about__text prose prose--lg" data-reveal>
+            <p>Je suis en dernière année à l'ENSICAEN, en spécialité ISIA (Image, Son et Intelligence Artificielle), après un DUT informatique. Ma spécialisation est l'intelligence artificielle : machine learning, deep learning, vision par ordinateur et IA générative.</p>
+            <p>J'aime autant le développement logiciel et la conception d'interfaces. Les deux se rejoignent dans ce qui m'intéresse le plus : intégrer des modèles dans des applications et des processus existants, pour aider les gens à prendre de meilleures décisions.</p>
+            <p>À terme, je vise en priorité des postes d'ingénieur IA, avec une évolution vers l'expertise technique et l'architecture de solutions. Je m'intéresse en particulier à ce que l'IA et l'exploitation des données peuvent apporter à des problématiques concrètes. Mes expériences professionnelles se résument à des stages : je souhaite démarrer ma carrière avec ce stage de fin d'études.</p>
           </div>
-          <div class="skills__col">
-            <h3>Software Engineering</h3>
-            <ul>
-              <li><b>Python</b><span>Projets 01 · 04 · 05</span></li>
-              <li><b>C#</b><span>Projet 02</span></li>
-              <li><b>Développement d'applications</b><span>Projets 02 · 03</span></li>
-              <li><b>PHP</b><span>Projet 03</span></li>
-              <li><b>Design patterns</b><span>Projet 02</span></li>
-              <li><b>API REST · FastAPI</b><span>Projet 04</span></li>
-              <li><b>Automatisation de workflows</b><span>Projet 05</span></li>
-              <li class="sec"><b>C++</b></li>
-              <li class="sec"><b>Java</b></li>
-              <li class="sec"><b>Scala</b></li>
-              <li class="sec"><b>Architecture logicielle · UML</b></li>
-            </ul>
-          </div>
-          <div class="skills__col">
-            <h3>Frontend &amp; Product Design</h3>
-            <ul>
-              <li><b>Conception d'interfaces UI/UX</b><span>Projets 02 · 03</span></li>
-              <li><b>JavaScript</b><span>Projets 03 · 04</span></li>
-              <li><b>Développement web</b><span>Projet 03</span></li>
-              <li><b>Interaction en VR</b><span>Projet 02</span></li>
-              <li class="sec"><b>React</b></li>
-              <li class="sec"><b>Figma</b></li>
-            </ul>
-          </div>
-          <div class="skills__col">
-            <h3>Tools &amp; Technologies</h3>
-            <ul>
-              <li><b>Git</b><span>Projet 02</span></li>
-              <li><b>Unity</b><span>Projet 02</span></li>
-              <li><b>Meta Quest</b><span>Projet 02</span></li>
-              <li><b>Agile · Scrum</b><span>Projet 03</span></li>
-              <li class="sec"><b>Anglais — TOEIC 955</b></li>
-            </ul>
-          </div>
+          <dl class="facts" data-reveal>
+            <div><dt class="mono">Formation</dt><dd>ENSICAEN, diplôme d'ingénieur<br><span>Spécialité ISIA · 2024 – 2027</span></dd></div>
+            <div><dt class="mono">Avant</dt><dd>DUT Informatique<br><span>Major de promotion en 1<sup>re</sup> année · 2022 – 2024</span></dd></div>
+            <div><dt class="mono">Langues</dt><dd>Anglais, TOEIC 955<br><span>Espagnol, niveau scolaire</span></dd></div>
+            <div><dt class="mono">Objectif</dt><dd>Ingénieur IA / logiciel<br><span>IA et données appliquées, notamment à l'esport</span></dd></div>
+            <div><dt class="mono">Basé à</dt><dd>Caen</dd></div>
+          </dl>
         </div>
-        <p class="skills__legend reveal"><span class="lg lg--a"></span> Mis en œuvre dans un projet présenté <span class="lg lg--b"></span> Pratiqué en formation / projets personnels</p>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section" id="experience" aria-labelledby="exp-title">
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section" id="competences" aria-labelledby="competences-title">
       <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow">Experience</p>
-          <h2 id="exp-title">Parcours.</h2>
+        <header class="section__head" data-reveal>
+          <p class="section__label mono">03 — Compétences</p>
+          <div>
+            <h2 class="section__title" id="competences-title">Ce que j'utilise, et où.</h2>
+            <p class="section__sub">Pas de jauges : chaque compétence renvoie aux projets où je l'ai mise en œuvre.</p>
+          </div>
         </header>
+        <div class="skills">
+          <section class="skillset" data-reveal aria-labelledby="sk1">
+            <h3 id="sk1">AI &amp; Data Science</h3>
+            <ul>
+              <li><span>Python</span><small class="mono">Cytologie · Tennis · Wavely</small></li>
+              <li><span>PyTorch</span><small class="mono">Cytologie</small></li>
+              <li><span>Multiple Instance Learning</span><small class="mono">Cytologie</small></li>
+              <li><span>Vision, images médicales (WSI, DICOM)</span><small class="mono">Cytologie</small></li>
+              <li><span>scikit-learn, LightGBM, pandas</span><small class="mono">Tennis</small></li>
+              <li><span>Validation et calibration de modèles</span><small class="mono">Tennis</small></li>
+              <li><span>Agents IA, orchestration</span><small class="mono">Wavely</small></li>
+            </ul>
+          </section>
+          <section class="skillset" data-reveal aria-labelledby="sk2">
+            <h3 id="sk2">Software Engineering</h3>
+            <ul>
+              <li><span>C#, design patterns</span><small class="mono">Ulster</small></li>
+              <li><span>FastAPI</span><small class="mono">Tennis</small></li>
+              <li><span>PHP</span><small class="mono">Transdev</small></li>
+              <li><span>Architecture logicielle, UML</span><small class="mono">Formation</small></li>
+              <li><span>Automatisation (Bash, systemd)</span><small class="mono">Wavely</small></li>
+            </ul>
+            <p class="skillset__also">Aussi pratiqués en formation : C++, Java, Scala.</p>
+          </section>
+          <section class="skillset" data-reveal aria-labelledby="sk3">
+            <h3 id="sk3">Frontend &amp; Product Design</h3>
+            <ul>
+              <li><span>JavaScript</span><small class="mono">Transdev · Tennis</small></li>
+              <li><span>Conception d'interfaces, ergonomie</span><small class="mono">Transdev · Ulster</small></li>
+              <li><span>Recueil du besoin, démonstration</span><small class="mono">Transdev</small></li>
+            </ul>
+            <p class="skillset__also">Aussi pratiqués : React, Figma.</p>
+          </section>
+          <section class="skillset" data-reveal aria-labelledby="sk4">
+            <h3 id="sk4">Tools &amp; Technologies</h3>
+            <ul>
+              <li><span>Git, branches de fonctionnalités</span><small class="mono">Ulster</small></li>
+              <li><span>Unity</span><small class="mono">Ulster</small></li>
+              <li><span>VR, Meta Quest</span><small class="mono">Ulster</small></li>
+              <li><span>Agile, SCRUM</span><small class="mono">Transdev</small></li>
+              <li><span>Linux</span><small class="mono">Wavely</small></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
 
+    <!-- ============ PARCOURS ============ -->
+    <section class="section" id="parcours" aria-labelledby="parcours-title">
+      <div class="wrap">
+        <header class="section__head" data-reveal>
+          <p class="section__label mono">04 — Parcours</p>
+          <h2 class="section__title" id="parcours-title">Expériences et formation.</h2>
+        </header>
         <ol class="timeline">
-          <li class="reveal">
-            <div class="timeline__when">Sept. – déc. 2026</div>
-            <div class="timeline__what">
-              <h3>Ingénieur IA / Data — projet</h3>
-              <p class="timeline__org">CHU de Caen, en collaboration avec l'ENSICAEN</p>
-              <p>Conception, en équipe, d'une IA de détection de pathologies cancéreuses sur lames cytologiques : prétraitement d'image pour la sélection de zones d'intérêt, modèle de fondation, ABMIL.</p>
-              <a class="link" href="#p1-title">Voir le projet 01 →</a>
-            </div>
+          <li data-reveal>
+            <p class="timeline__date mono">Sept. – déc. 2026</p>
+            <div><h3>Ingénieur IA / Data <span>· projet</span></h3><p class="timeline__org">CHU de Caen, en collaboration avec l'ENSICAEN</p><p>Conception, en équipe, d'une IA de détection de pathologies cancéreuses sur lames cytologiques : prétraitement d'image pour la sélection de zones d'intérêt, modèle de fondation, ABMIL.</p></div>
+            <a class="timeline__link mono" href="#p-cytologie">Projet 01 →</a>
           </li>
-          <li class="reveal">
-            <div class="timeline__when">Avril – juillet 2026<br><span>16 semaines</span></div>
-            <div class="timeline__what">
-              <h3>Développeur Unity — stage</h3>
-              <p class="timeline__org">Ulster University — Derry, Irlande du Nord</p>
-              <p>Développement d'une application éducative en réalité virtuelle (jeu de mots) au sein d'un environnement de recherche sur les systèmes intelligents. Unity, C#, patrons de conception, mécaniques de jeu, leaderboards, préparation à la publication Meta Quest.</p>
-              <a class="link" href="#p2-title">Voir le projet 02 →</a>
-            </div>
+          <li data-reveal>
+            <p class="timeline__date mono">Avr. – juil. 2026</p>
+            <div><h3>Développeur jeu vidéo <span>· stage, 16 semaines</span></h3><p class="timeline__org">Ulster University, Derry (Irlande du Nord)</p><p>Application éducative en réalité virtuelle (jeu de mots) avec Unity et C# : mécaniques de jeu, design patterns, leaderboards, préparation à la publication sur Meta Quest.</p></div>
+            <a class="timeline__link mono" href="#p-vr">Projet 03 →</a>
           </li>
-          <li class="reveal">
-            <div class="timeline__when">Avril – juin 2024</div>
-            <div class="timeline__what">
-              <h3>Développeur logiciel — stage</h3>
-              <p class="timeline__org">Transdev Le Havre — Le Havre</p>
-              <p>Développement d'un annuaire virtuel en JavaScript et PHP : recueil du besoin, conception de l'interface, développement et démonstration au client, en environnement semi-agile (Scrum quotidien).</p>
-              <a class="link" href="#p3-title">Voir le projet 03 →</a>
-            </div>
+          <li data-reveal>
+            <p class="timeline__date mono">Avr. – juin 2024</p>
+            <div><h3>Développeur logiciel <span>· stage</span></h3><p class="timeline__org">Transdev Le Havre</p><p>Développement d'un annuaire virtuel en JavaScript et PHP, recueil du besoin et démonstration au client.</p></div>
+            <a class="timeline__link mono" href="#p-annuaire">Projet 05 →</a>
           </li>
-          <li class="reveal">
-            <div class="timeline__when">2024 – 2027</div>
-            <div class="timeline__what">
-              <h3>Diplôme d'ingénieur — spécialité ISIA</h3>
-              <p class="timeline__org">ENSICAEN — École nationale supérieure d'ingénieurs de Caen</p>
-              <p>Image, Son et Intelligence Artificielle. Spécialisation en intelligence artificielle ; architecture logicielle ; gestion de projet (agilité, Git).</p>
-            </div>
+          <li class="timeline__edu" data-reveal>
+            <p class="timeline__date mono">2024 – 2027</p>
+            <div><h3>ENSICAEN <span>· diplôme d'ingénieur, spécialité ISIA</span></h3><p>Image, Son et Intelligence Artificielle. Spécialisation en intelligence artificielle, architecture logicielle, gestion de projet (agilité, Git).</p></div>
           </li>
-          <li class="reveal">
-            <div class="timeline__when">2022 – 2024</div>
-            <div class="timeline__what">
-              <h3>DUT Informatique</h3>
-              <p class="timeline__org">IUT Informatique</p>
-              <p>Développement logiciel orienté objet, bases de données relationnelles, ergonomie et conception d'interface. Major de promotion en première année.</p>
-            </div>
+          <li class="timeline__edu" data-reveal>
+            <p class="timeline__date mono">2022 – 2024</p>
+            <div><h3>IUT Informatique <span>· DUT</span></h3><p>Développement orienté objet, bases de données, ergonomie des interfaces. Major de promotion en première année.</p></div>
           </li>
         </ol>
       </div>
@@ -549,23 +516,24 @@
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <p class="eyebrow reveal">Contact</p>
-        <h2 id="contact-title" class="contact__title reveal">Parlons IA, data,<br>produit ou esport.</h2>
-        <p class="contact__sub reveal">Un projet technologique, un poste, une idée autour de l'IA appliquée ou de la donnée dans le gaming : je suis ouvert à l'échange.</p>
-        <ul class="contact__links reveal">
-          <li><span>E-mail</span><a href="mailto:yverdier.pro@gmail.com">yverdier.pro@gmail.com</a></li>
-          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/yanis-verdier" target="_blank" rel="noopener">linkedin.com/in/yanis-verdier</a></li>
-          <li><span>GitHub</span><a href="https://github.com/Utaa76" target="_blank" rel="noopener">github.com/Utaa76</a></li>
-          <li><span>CV</span><a href="assets/CV-Yanis-Verdier.pdf" target="_blank" rel="noopener">Télécharger (PDF)</a></li>
+        <p class="section__label mono" data-reveal>05 — Contact</p>
+        <h2 class="contact__title" id="contact-title" data-reveal>Un projet autour de l'IA, de la donnée ou du jeu vidéo ? Parlons-en.</h2>
+        <p class="contact__lead" data-reveal>Je suis ouvert aux échanges sur des projets technologiques, d'intelligence artificielle, de data science ou de gaming.</p>
+        <a class="contact__mail" href="mailto:yverdier.pro@gmail.com" data-reveal>yverdier.pro@gmail.com</a>
+        <ul class="contact__links" data-reveal>
+          <li><a class="link ext" href="https://www.linkedin.com/in/yanis-verdier">LinkedIn</a></li>
+          <li><a class="link ext" href="https://github.com/Utaa76">GitHub</a></li>
+          <li><a class="link" href="assets/CV-Yanis-Verdier.pdf" download>CV (PDF)</a></li>
+          <li><button class="link" type="button" data-print>Version imprimable</button></li>
         </ul>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__inner">
-      <span>© <span data-year>2026</span> Yanis Verdier</span>
-      <button class="link" type="button" data-print>Imprimer / exporter en PDF</button>
+    <div class="wrap footer__inner mono">
+      <p>Yanis Verdier · <span data-year>2026</span></p>
+      <p>Site statique, sans traceur ni cookie.</p>
     </div>
   </footer>
 
