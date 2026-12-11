@@ -71,8 +71,8 @@
       <ol class="index" aria-label="Sélection de projets" data-reveal>
         <li><a href="#p-cytologie" style="--p: var(--c-cyto)"><span class="index__n mono">01</span><span class="index__t">Analyse de lames de cytologie</span><span class="index__d mono">Deep learning · Vision</span><span class="index__y mono">2026</span></a></li>
         <li><a href="#p-tennis" style="--p: var(--c-tennis)"><span class="index__n mono">02</span><span class="index__t">Prédiction de matchs ATP</span><span class="index__d mono">Machine learning · Données</span><span class="index__y mono">2025–26</span></a></li>
-        <li><a href="#p-vr" style="--p: var(--c-vr)"><span class="index__n mono">03</span><span class="index__t">Jeu de mots en réalité virtuelle</span><span class="index__d mono">Unity · VR</span><span class="index__y mono">2026</span></a></li>
-        <li><a href="#p-wavely" style="--p: var(--c-wavely)"><span class="index__n mono">04</span><span class="index__t">Wavely, vidéo par agents IA</span><span class="index__d mono">IA générative · Automatisation</span><span class="index__y mono">2026</span></a></li>
+        <li><a href="#p-vr" style="--p: var(--c-vr)"><span class="index__n mono">03</span><span class="index__t">Jeu du pendu en réalité virtuelle</span><span class="index__d mono">Unity · VR</span><span class="index__y mono">2026</span></a></li>
+        <li><a href="#p-wavely" style="--p: var(--c-wavely)"><span class="index__n mono">04</span><span class="index__t">Wavely, production de Shorts par agents</span><span class="index__d mono">Agents · Orchestration</span><span class="index__y mono">2026</span></a></li>
         <li><a href="#p-annuaire" style="--p: var(--c-annuaire)"><span class="index__n mono">05</span><span class="index__t">Annuaire virtuel</span><span class="index__d mono">Web · Produit</span><span class="index__y mono">2024</span></a></li>
       </ol>
     </section>
@@ -235,7 +235,7 @@
           <header class="project__head" data-reveal>
             <p class="project__num" aria-hidden="true">03</p>
             <p class="project__kicker">Stage de 16 semaines · Ulster University, Derry</p>
-            <h3 class="project__title" id="p3-title">Jeu de mots éducatif en réalité virtuelle</h3>
+            <h3 class="project__title" id="p3-title">Jeu du pendu éducatif en réalité virtuelle</h3>
             <p class="project__lede">Développer une application éducative en VR, des mécaniques de jeu jusqu'à la préparation de sa publication sur Meta Quest.</p>
           </header>
 
@@ -278,7 +278,7 @@
             </aside>
             <div class="prose" data-reveal>
               <h4>Contexte</h4>
-              <p>Le stage s'est déroulé à l'Ulster University, dans un environnement de recherche sur les systèmes intelligents. L'objectif était de produire un jeu de mots jouable en réalité virtuelle, pensé comme un outil d'apprentissage.</p>
+              <p>Le stage s'est déroulé à l'Ulster University, dans un environnement de recherche sur les systèmes intelligents. L'objectif était de produire un jeu du pendu jouable en réalité virtuelle, pensé comme un outil d'apprentissage.</p>
               <h4>Ce que j'ai fait</h4>
               <ul>
                 <li>Développement de l'application avec Unity et C#, en m'appuyant sur des design patterns.</li>
@@ -301,54 +301,59 @@
           <header class="project__head" data-reveal>
             <p class="project__num" aria-hidden="true">04</p>
             <p class="project__kicker">Projet personnel expérimental · 2026</p>
-            <h3 class="project__title" id="p4-title">Wavely, production de vidéos courtes par agents IA</h3>
-            <p class="project__lede">Un pipeline qui produit des vidéos verticales, de l'idée à la publication, en orchestrant plusieurs agents et outils d'IA générative.</p>
+            <h3 class="project__title" id="p4-title">Wavely, production de Shorts par une chaîne d'agents</h3>
+            <p class="project__lede">Une chaîne de production de Shorts : des agents spécialisés, encadrée par un runner Python déterministe, du choix du sujet à la mesure des résultats.</p>
           </header>
 
           <figure class="panel" data-reveal>
-            <div class="pipe" aria-hidden="true">
-              <div class="pipe__trigger mono">timer systemd<br><span>toutes les heures</span></div>
+            <div class="pipe pipe--5" aria-hidden="true">
+              <div class="pipe__trigger mono">runner Python<br><span>reprises · pauses</span></div>
               <div class="pipe__stage">
-                <p class="pipe__n mono">1</p><p class="pipe__t">Proposition</p>
-                <ul class="chips mono"><li>topic-scout</li><li>stats</li></ul>
+                <p class="pipe__n mono">1</p><p class="pipe__t">Sujet et recherche</p>
+                <ul class="chips mono"><li>topic-selector</li><li>researcher</li></ul>
               </div>
               <div class="pipe__stage">
-                <p class="pipe__n mono">2</p><p class="pipe__t">Script</p>
-                <ul class="chips mono"><li>copywriter</li><li>hook-reviewer</li><li>Piper TTS</li></ul>
+                <p class="pipe__n mono">2</p><p class="pipe__t">Brief et script</p>
+                <ul class="chips mono"><li>strategist</li><li>scriptwriter</li><li>reviewer</li></ul>
               </div>
               <div class="pipe__stage">
-                <p class="pipe__n mono">3</p><p class="pipe__t">Composition</p>
-                <ul class="chips mono"><li>video_compose</li><li>frame-checker</li></ul>
+                <p class="pipe__n mono">3</p><p class="pipe__t">Production</p>
+                <ul class="chips mono"><li>composer</li><li>frame-checker</li><li>qc-crosscheck</li></ul>
               </div>
               <div class="pipe__stage">
-                <p class="pipe__n mono">4</p><p class="pipe__t">Publication</p>
-                <ul class="chips mono"><li>uploader</li></ul>
+                <p class="pipe__n mono">4</p><p class="pipe__t">Mesure</p>
+                <ul class="chips mono"><li>analytics</li><li>analyst</li></ul>
+              </div>
+              <div class="pipe__stage">
+                <p class="pipe__n mono">5</p><p class="pipe__t">Boucle d'amélioration</p>
+                <ul class="chips mono"><li>propositions</li><li>validation humaine</li></ul>
               </div>
             </div>
-            <figcaption>Les quatre étapes du pipeline. Chaque losange marque un point de contrôle : l'étape suivante ne démarre que si l'artefact produit est valide.</figcaption>
+            <figcaption>Les cinq phases du pipeline. Le runner gère l'ordre, les points de contrôle et les reprises, et les décisions créatives restent aux agents. Les résultats mesurés alimentent des propositions de nouvelles règles, que je valide avant qu'elles entrent dans le profil : chaque vidéo bénéficie ainsi des précédentes.</figcaption>
           </figure>
 
           <div class="project__body">
             <aside class="spec" data-reveal>
               <dl>
                 <div><dt>Cadre</dt><dd>Projet personnel, réalisé seul</dd></div>
-                <div><dt>Base</dt><dd>OpenMontage, système open source de production vidéo par agents</dd></div>
-                <div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>Claude Code</li><li>Bash</li><li>systemd</li><li>Piper TTS</li></ul></dd></div>
+                <div><dt>Base</dt><dd>OpenMontage, moteur open source de production de Shorts</dd></div>
+                <div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>Remotion</li><li>Piper TTS</li><li>API YouTube</li></ul></dd></div>
               </dl>
             </aside>
             <div class="prose" data-reveal>
               <h4>Contexte</h4>
-              <p>Je voulais voir jusqu'où on peut automatiser une chaîne de production vidéo sans perdre le contrôle de la qualité. Le projet s'appuie sur OpenMontage, un outil open source que je n'ai pas écrit. Ma partie est le pipeline Wavely construit par-dessus.</p>
+              <p>OpenMontage est un moteur de production de Shorts générique, que je n'ai pas écrit. Wavely est le projet que j'ai construit par-dessus : une chaîne de production complète, pensée pour être vérifiable à chaque étape.</p>
               <h4>Ce que j'ai fait</h4>
               <ul>
-                <li>Un pipeline en quatre étapes (proposition, script, composition, publication), chacune suivie d'un point de contrôle.</li>
-                <li>Des sous-agents spécialisés : repérage de sujets, statistiques de la chaîne, rédaction, relecture de l'accroche, vérification des images, mise en ligne.</li>
-                <li>Des scripts Python pour la veille des tendances et la gestion des points de contrôle.</li>
-                <li>Une exécution autonome : un timer systemd vérifie toutes les heures s'il manque une vidéo au planning et lance une production si besoin.</li>
-                <li>Synthèse vocale locale avec Piper, musiques sous licence Pixabay avec crédits.</li>
+                <li>Un profil de chaîne versionné : 44 règles, hypothèses et expériences, chacune avec l'historique de ses changements. Aucun changement ne passe sans validation écrite.</li>
+                <li>Un runner Python qui s'occupe de l'orchestration technique : ordre des étapes, points de contrôle, reprises, pause quand la limite d'usage est atteinte.</li>
+                <li>Une chaîne d'agents : choix du sujet, recherche avec registre des affirmations, brief, script, relecture avant production, rendu Remotion, puis contrôle des images avec recoupement.</li>
+                <li>Des garde-fous : le code calcule la confiance de chaque affirmation, et une affirmation centrale non soutenue bloque la publication. Un forçage est possible, mais la phrase est enregistrée sans tampon de vérification.</li>
+                <li>Une boucle d'amélioration : les analyses produisent des propositions de règles ou d'expériences, jamais de changements directs. Une fois validées, elles enrichissent le profil et orientent les vidéos suivantes.</li>
+                <li>Une mesure : collecte via l'API YouTube et via Chrome pour TikTok, rapports calculés, interprétés par un agent analyste. Rien n'est modifié automatiquement dans le profil.</li>
               </ul>
               <h4>Ce qui est intéressant</h4>
-              <p>Chaque étape produit un artefact validé par un schéma avant de passer à la suivante. Le pipeline peut reprendre après une erreur, et il remet un humain dans la boucle dès qu'un outil payant entre en jeu.</p>
+              <p>Le partage des rôles est strict : le code décide de ce qui se vérifie (ordre, confiance, doublons) et les agents font le travail créatif. Les chiffres sont calculés et jamais écrits à la main. Le projet est en pilote : les premières vidéos de Wavely sont programmées avec publication manuelle, et le minuteur automatique reste désactivé tant que la chaîne n'est pas finalisée.</p>
             </div>
           </div>
         </div>
@@ -503,7 +508,7 @@
           </li>
           <li data-reveal>
             <p class="timeline__date mono">Avr. – juil. 2026</p>
-            <div><h3>Développeur jeu vidéo <span>· stage, 16 semaines</span></h3><p class="timeline__org">Ulster University, Derry (Irlande du Nord)</p><p>Application éducative en réalité virtuelle (jeu de mots) avec Unity et C# : mécaniques de jeu, design patterns, leaderboards, préparation à la publication sur Meta Quest.</p></div>
+            <div><h3>Développeur jeu vidéo <span>· stage, 16 semaines</span></h3><p class="timeline__org">Ulster University, Derry (Irlande du Nord)</p><p>Application éducative en réalité virtuelle (jeu du pendu) avec Unity et C# : mécaniques de jeu, design patterns, leaderboards, préparation à la publication sur Meta Quest.</p></div>
             <a class="timeline__link mono" href="#p-vr">Projet 03 →</a>
           </li>
           <li data-reveal>

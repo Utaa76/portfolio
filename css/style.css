@@ -358,6 +358,9 @@ em { font-style: italic; }
 
 /* Pipeline Wavely */
 .pipe { display: grid; grid-template-columns: 110px repeat(4, 1fr); gap: 28px; align-items: stretch; }
+.pipe--5 { grid-template-columns: 110px repeat(5, 1fr); gap: 24px; }
+.pipe--5 > *:not(:last-child)::after { right: -16.5px; }
+.pipe--5 > *:not(:last-child)::before { right: -24px; width: 24px; }
 .pipe > * { position: relative; }
 .pipe > *:not(:last-child)::after {
   /* point de contrôle entre deux étapes */
@@ -480,7 +483,7 @@ em { font-style: italic; }
 @media (max-width: 1024px) {
   .flow--5 { grid-template-columns: repeat(3, 1fr); row-gap: 28px; }
   .flow--5 .flow__step:nth-child(3)::after { display: none; }
-  .pipe { grid-template-columns: repeat(2, 1fr); }
+  .pipe, .pipe--5 { grid-template-columns: repeat(2, 1fr); }
   .pipe__trigger { grid-column: 1 / -1; flex-direction: row; gap: 8px; }
   .pipe > *::before, .pipe > *::after { display: none; }
   .panel--split { grid-template-columns: 1fr; }
